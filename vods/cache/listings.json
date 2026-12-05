@@ -836,7 +836,8 @@
         "3gJDvkObdhg",
         "QszkKSjsdBc",
         "LWJOQjco2BA",
-        "xw3QeIpJkcw"
+        "xw3QeIpJkcw",
+        "Mpq-vykokEw"
       ],
       "complete": true
     },
@@ -4162,7 +4163,10 @@
         "uNOKGN3EZMc",
         "TcZ_vXTnF6U",
         "XglU0-w9deQ",
-        "To2WuUoWfDA"
+        "To2WuUoWfDA",
+        "T8OkTaVtaVk",
+        "GK06UYhBhYk",
+        "WWyacfJVN7c"
       ],
       "complete": true
     },
@@ -16335,7 +16339,8 @@
         "TxgcmI8JrIc",
         "oI21WVPWmmE",
         "Gehchgl_0v0",
-        "ob8hkzmTPBs"
+        "ob8hkzmTPBs",
+        "FCGegkSZWeQ"
       ],
       "complete": true
     },
@@ -110443,7 +110448,17 @@
         "SGkyoegejpE",
         "TrD0eY0Gp-A",
         "T5yZvH9zGIs",
-        "GvdnOBs2QW8"
+        "GvdnOBs2QW8",
+        "j6HM01g8Dek",
+        "rxpmd-kYoOA",
+        "mzUfe0RGYtU",
+        "Uh-jfaDgAgo",
+        "gAkFZfpxT-w",
+        "O-YmKNhMidY",
+        "GdZUtFh1vwc",
+        "pEjAYOfmjNU",
+        "PVKwi7J7HEo",
+        "xY0iYyguC2Q"
       ],
       "complete": true
     },
@@ -134545,7 +134560,8 @@
         "BtFqbAIj6Ao",
         "3uT3jENyeog",
         "29Xs2-mPDeU",
-        "TGMow6PilVs"
+        "TGMow6PilVs",
+        "5Pw13mxcrg8"
       ],
       "complete": true
     },
@@ -1222541,6 +1222557,134 @@
       "uploadDate": "20261204",
       "order": 1,
       "durationSec": 1803
+    },
+    "Mpq-vykokEw": {
+      "id": "Mpq-vykokEw",
+      "title": "Ahri Mid vs Cassiopeia (FNC Vladi) - EUW Challenger Patch 26.23",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261205",
+      "order": 1,
+      "durationSec": 1801
+    },
+    "T8OkTaVtaVk": {
+      "id": "T8OkTaVtaVk",
+      "title": "Zed SOLO KILLS Tryndamere | BR Master Patch 26.23 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261205",
+      "order": 1,
+      "durationSec": 13
+    },
+    "GK06UYhBhYk": {
+      "id": "GK06UYhBhYk",
+      "title": "Zed Mid vs Fizz - EUW Grandmaster Patch 26.23",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261205",
+      "order": 2,
+      "durationSec": 1509
+    },
+    "WWyacfJVN7c": {
+      "id": "WWyacfJVN7c",
+      "title": "Zed SOLO KILLS Lissandra | VN Master Patch 26.23 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261204",
+      "order": 3,
+      "durationSec": 14
+    },
+    "FCGegkSZWeQ": {
+      "id": "FCGegkSZWeQ",
+      "title": "DK Doran Ambessa vs Darius [ TOP ] Lol Korea Master Patch 26.23",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261205",
+      "order": 1,
+      "durationSec": 1728
+    },
+    "j6HM01g8Dek": {
+      "id": "j6HM01g8Dek",
+      "title": "Teemo Top vs Singed - KR Grandmaster Patch 26.23",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261205",
+      "order": 1,
+      "durationSec": 1650
+    },
+    "rxpmd-kYoOA": {
+      "id": "rxpmd-kYoOA",
+      "title": "Jax Top vs Gangplank - KR Grandmaster Patch 26.23",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261205",
+      "order": 2,
+      "durationSec": 1818
+    },
+    "mzUfe0RGYtU": {
+      "id": "mzUfe0RGYtU",
+      "title": "Ashe ADC vs Lucian - KR Master Patch 26.23",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261205",
+      "order": 3,
+      "durationSec": 1788
+    },
+    "Uh-jfaDgAgo": {
+      "id": "Uh-jfaDgAgo",
+      "title": "Nidalee Jungle vs Zyra - KR Challenger Patch 26.23",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261205",
+      "order": 4,
+      "durationSec": 1854
+    },
+    "gAkFZfpxT-w": {
+      "id": "gAkFZfpxT-w",
+      "title": "Urgot Top vs Wukong - NA Challenger Patch 26.23",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261205",
+      "order": 5,
+      "durationSec": 1473
+    },
+    "O-YmKNhMidY": {
+      "id": "O-YmKNhMidY",
+      "title": "Nilah ADC vs Jinx - KR Master Patch 26.23",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261205",
+      "order": 6,
+      "durationSec": 1714
+    },
+    "GdZUtFh1vwc": {
+      "id": "GdZUtFh1vwc",
+      "title": "Lucian ADC vs Hwei - KR Grandmaster Patch 26.23",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261205",
+      "order": 7,
+      "durationSec": 1667
+    },
+    "pEjAYOfmjNU": {
+      "id": "pEjAYOfmjNU",
+      "title": "Vex Mid vs Twisted Fate - KR Grandmaster Patch 26.23",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261204",
+      "order": 8,
+      "durationSec": 1741
+    },
+    "PVKwi7J7HEo": {
+      "id": "PVKwi7J7HEo",
+      "title": "Kalista ADC vs Lucian (NS Lucy) - KR Challenger Patch 26.23",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261204",
+      "order": 9,
+      "durationSec": 1627
+    },
+    "xY0iYyguC2Q": {
+      "id": "xY0iYyguC2Q",
+      "title": "Kled Top vs Varus - KR Grandmaster Patch 26.23",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261204",
+      "order": 10,
+      "durationSec": 1713
+    },
+    "5Pw13mxcrg8": {
+      "id": "5Pw13mxcrg8",
+      "title": "My Silent Brother Swallowed 65 Decibels to Save Me",
+      "channel": "UCGZSita438Rw3GnkLTrsX7w",
+      "uploadDate": "20261205",
+      "order": 1,
+      "durationSec": 144
     }
   }
 }
