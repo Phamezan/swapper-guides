@@ -1,0 +1,999 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-12T05:34:30.463Z",
+  "champions": {
+    "1": {
+      "sha256": "305eec6d23cd0baea099a6765670520ef50e3384336b521c193e9b9127368e0f",
+      "guides": 1,
+      "general": 1,
+      "vods": 66
+    },
+    "2": {
+      "sha256": "748f08aa273d4635e14150c0724d07dc94d05ed471d66a6cebaf523df4574c58",
+      "guides": 0,
+      "general": 1,
+      "vods": 65
+    },
+    "3": {
+      "sha256": "14d3cc638d6ebbdaa1e914126bed269dc98378b628a42cd974b3cdb509108c0d",
+      "guides": 4,
+      "general": 1,
+      "vods": 68
+    },
+    "4": {
+      "sha256": "2414d974be5ea7c25a0bea6de675d12b9825ea606463fd30e5f5aaee1d0147c3",
+      "guides": 4,
+      "general": 1,
+      "vods": 72
+    },
+    "5": {
+      "sha256": "2eff28422456a001f2f2b0159eaa375f9faf8915a12a6b15850aa1730762d425",
+      "guides": 0,
+      "vods": 73
+    },
+    "6": {
+      "sha256": "eb7dafbc0b0774598dea49af008390dc99546d0365425e74259c0a4ada73ac6a",
+      "guides": 5,
+      "general": 1,
+      "vods": 67
+    },
+    "7": {
+      "sha256": "c0a3c0fb34ac7c96649cc945ceaefd2c52a01c31a13b377f3b51ec7003edb765",
+      "guides": 8,
+      "general": 1,
+      "vods": 68
+    },
+    "8": {
+      "sha256": "2d492bad94bf5200227089cec6e73cb243f90076b78e200646e7a68255ca66b6",
+      "guides": 4,
+      "general": 1,
+      "vods": 72
+    },
+    "9": {
+      "sha256": "fed6f127b9fd792d636bcd60d33265ee9f347c98b78b6113293e56c5d0e2efe5",
+      "guides": 0,
+      "general": 1,
+      "vods": 62
+    },
+    "10": {
+      "sha256": "e68872931dfa7cdb51c84f1b7f5b4f63955b3808729cfa5431f850b75142b016",
+      "guides": 0,
+      "general": 1,
+      "vods": 82
+    },
+    "11": {
+      "sha256": "99e3740162dfc227a5cdbddc707efb3812c710630151ad6efdfba6486957c10b",
+      "guides": 0,
+      "general": 1,
+      "vods": 67
+    },
+    "12": {
+      "sha256": "e78746c90288a4a6ea918745ad02497d89b370f61836dfb2a8924a096a68d0c5",
+      "guides": 0,
+      "general": 1,
+      "vods": 32
+    },
+    "13": {
+      "sha256": "2dd9b6ab8e6039e12e97f8274b51e64b909435a75b72278d1bf00c252590bb7d",
+      "guides": 2,
+      "general": 1,
+      "vods": 67
+    },
+    "14": {
+      "sha256": "25b91bba7d438c426184a7695dcf530d6f27efb3c2096f73fd6f5269e964fafe",
+      "guides": 0,
+      "general": 1,
+      "vods": 63
+    },
+    "15": {
+      "sha256": "1e0f80f9da7ea401516fa0a4bc103f321985be4a1a951992bdcbeb8de7a499bc",
+      "guides": 0,
+      "vods": 49
+    },
+    "16": {
+      "sha256": "b0691f2717d390e83b94f890b1b125e17f8c85a7e7c22700616ccb4f9a7a8d16",
+      "guides": 2,
+      "vods": 53
+    },
+    "17": {
+      "sha256": "7d46cacf74bd823fb8ba6995d78caae03ed6ba349ad0dae3dd4b6a7b460ea0f5",
+      "guides": 1,
+      "general": 1,
+      "vods": 71
+    },
+    "18": {
+      "sha256": "ea2971cd0de68e0b1647880a8672a32ce9b74f27574ce410725cca056800644f",
+      "guides": 1,
+      "vods": 73
+    },
+    "19": {
+      "sha256": "4cd8cb0f89953439d86e9cafbf09963b67769d1363967733b443fe683566c9e6",
+      "guides": 0,
+      "general": 1,
+      "vods": 74
+    },
+    "20": {
+      "sha256": "2eb8ba11df7517a78a91313da0cc35569c23087c0d3228f3de4c24186513e2ee",
+      "guides": 0,
+      "vods": 65
+    },
+    "21": {
+      "sha256": "9eac73922881f2f3c54b9cd80a69ea1aed5881ccc1ea13f0167a36b95cef50ed",
+      "guides": 1,
+      "general": 1,
+      "vods": 44
+    },
+    "22": {
+      "sha256": "a8bb7493a169323d09025d40d3931872eeaf7f68e276f0e6cceb7bc28c4c43bb",
+      "guides": 1,
+      "general": 1,
+      "vods": 58
+    },
+    "23": {
+      "sha256": "85bc47ab0d3250fc79fa728bdae0e4db093de04d18b17731e7694a210d0ca339",
+      "guides": 1,
+      "general": 1,
+      "vods": 152
+    },
+    "24": {
+      "sha256": "b6f1cf759e9dcf10b40ed468ea12415832349bf21e487b5f2e0bf5d0f45df361",
+      "guides": 10,
+      "general": 1,
+      "vods": 66
+    },
+    "25": {
+      "sha256": "20dbe3cf8b36051e13679d0677e53a5552e6b0c2172e193bb14f19e5347f3e6f",
+      "guides": 0,
+      "general": 1,
+      "vods": 65
+    },
+    "26": {
+      "sha256": "40bfb344cdb80b2e42470077226bdc119ea24d6f5d7277c3f924cd21f358c833",
+      "guides": 0,
+      "general": 1,
+      "vods": 59
+    },
+    "27": {
+      "sha256": "a66e7c77d62be69dda4f9500b93edffd52ab7ee3037ac88b9789c5af7d602ef3",
+      "guides": 0,
+      "vods": 70
+    },
+    "28": {
+      "sha256": "69b35503720d81ca4173848b184ffe4771c1bbd90ed1404450f4557b16737385",
+      "guides": 0,
+      "general": 1,
+      "vods": 50
+    },
+    "29": {
+      "sha256": "e1863982e2397fc54d23057c6135f5c937b34cafa6314df12e5447b4d6b31876",
+      "guides": 0,
+      "vods": 65
+    },
+    "30": {
+      "sha256": "27a0509bf48565010d99567b1cfd82a751f1f15cce7fb56b69702985d20781a9",
+      "guides": 0,
+      "general": 1,
+      "vods": 44
+    },
+    "31": {
+      "sha256": "34038c2535cc86fad8f82a866774f26dad55fbcd49bda486079735552fd9af86",
+      "guides": 0,
+      "general": 1,
+      "vods": 87
+    },
+    "32": {
+      "sha256": "aa74af1a316a0a5c8fd5595b6ad6d74205f5022cd070b0d6ec68753a0b2d4ccf",
+      "guides": 0,
+      "general": 1,
+      "vods": 48
+    },
+    "33": {
+      "sha256": "3f084d55b7ff794e475935433449012a19295005370832e7ee0ee67b35ff29cc",
+      "guides": 0,
+      "vods": 66
+    },
+    "34": {
+      "sha256": "dade740a2b1ce49e2f5ddeea937ab2be8ef3a4a24e3ae979f57d9707e87908fc",
+      "guides": 2,
+      "general": 1,
+      "vods": 73
+    },
+    "35": {
+      "sha256": "1e9143c564c7a8ce831529edeb02cc529c38291ec9bf1b95a835ddb8ba3afc54",
+      "guides": 0,
+      "general": 1,
+      "vods": 62
+    },
+    "36": {
+      "sha256": "5130676fe3cf11b4882a5d13834bd37670afbae03ae643d4debc79017355ce7a",
+      "guides": 0,
+      "vods": 98
+    },
+    "37": {
+      "sha256": "fe056cde333f789e59043622c36bf1458417d8ce05c8b11b3154e72096a472d9",
+      "guides": 0,
+      "general": 1,
+      "vods": 41
+    },
+    "38": {
+      "sha256": "1f5a4253fa50b9b0e7be7d0284fb66dcc056c4b894ed6b7ac65b1045b0116e73",
+      "guides": 3,
+      "general": 1,
+      "vods": 61
+    },
+    "39": {
+      "sha256": "ebebace4f95ab6c87dab546cbb57711c150a7906736178991c5d5d4d3d9776e1",
+      "guides": 6,
+      "general": 2,
+      "vods": 94
+    },
+    "40": {
+      "sha256": "5c9e878cbb2ea9b9f6699ab037d78bd26f1e723217f8d59f450b94c26164fdce",
+      "guides": 0,
+      "general": 1,
+      "vods": 38
+    },
+    "41": {
+      "sha256": "7c7f6490fc830b6eb14f0f1e0f22d0b2c18917dbffb27aea4a11419d92579e2a",
+      "guides": 0,
+      "general": 1,
+      "vods": 90
+    },
+    "42": {
+      "sha256": "62623533da01324c615c04f3ccb7bbd94a43b7d9af158c9aeeece8bb4b7f67e1",
+      "guides": 0,
+      "general": 1,
+      "vods": 101
+    },
+    "43": {
+      "sha256": "fce4eb53db3319de689f60492175587f7066da752a1aeee6f0dd45bf56152951",
+      "guides": 0,
+      "general": 1,
+      "vods": 65
+    },
+    "44": {
+      "sha256": "a7af30ee07902228a576dd72b579cf84c7e7e6ec43f1d1097abfb3f75457cbb2",
+      "guides": 0,
+      "vods": 43
+    },
+    "45": {
+      "sha256": "2c4bbbb6bfe20e345bd2d99db698ca8109e1b925cac0dc5daaff81067bdd2deb",
+      "guides": 4,
+      "general": 2,
+      "vods": 54
+    },
+    "48": {
+      "sha256": "1b70c80a2ded124bdbac328b844930f263cd9e174a8e76ca322536c4d0e60fc6",
+      "guides": 0,
+      "general": 1,
+      "vods": 72
+    },
+    "50": {
+      "sha256": "d07d3960f411e66672e6bce13a85b7750fe61c4b551c3f30c6d5e7ad5861cb46",
+      "guides": 0,
+      "general": 1,
+      "vods": 71
+    },
+    "51": {
+      "sha256": "f242961eef7a52701b2e0b424c9bd670beeb9f786e88d022226a89ec898837e4",
+      "guides": 2,
+      "general": 1,
+      "vods": 60
+    },
+    "53": {
+      "sha256": "d0e778b95cbf7e3d9a930fd3b29134e85b4fb1ab280d405c28332de534db4676",
+      "guides": 0,
+      "general": 1,
+      "vods": 32
+    },
+    "54": {
+      "sha256": "b7ede9434c0309e313c49dc39295142768df9a394cf665b6130647dd89c536df",
+      "guides": 1,
+      "general": 1,
+      "vods": 68
+    },
+    "55": {
+      "sha256": "367fe54a11262fa3ed2a33a9ff978adfa46cf9ce772bd8bb508a178b5d5edc87",
+      "guides": 4,
+      "general": 1,
+      "vods": 87
+    },
+    "56": {
+      "sha256": "6be0fd4eed739a1d0f53edcbff3a2062a73d331b610b5ac583f80972d8689e89",
+      "guides": 0,
+      "general": 1,
+      "vods": 56
+    },
+    "57": {
+      "sha256": "4d61a23aacc91ad16261f3bf271ab0889e7450aed3ec1ed47a41647f5b0b7f08",
+      "guides": 0,
+      "general": 1,
+      "vods": 63
+    },
+    "58": {
+      "sha256": "44c02beff46c01b2075b671b0012560307be431ca50cf5746d98f7222944805f",
+      "guides": 0,
+      "vods": 51
+    },
+    "59": {
+      "sha256": "ee3e464b260d0c64488ca4225ed8ed66cd42fe196ef6977332774a8ffb4c594d",
+      "guides": 0,
+      "vods": 59
+    },
+    "60": {
+      "sha256": "795b942b8ad36bc1a0462402d4b4786211a206125ffcd7277aff6a433166ba4a",
+      "guides": 0,
+      "general": 1,
+      "vods": 65
+    },
+    "61": {
+      "sha256": "1fb42e86790d3e6dccf4a9ff03c8268381e50ae3127185b3e823537c991a1fa2",
+      "guides": 4,
+      "general": 1,
+      "vods": 61
+    },
+    "62": {
+      "sha256": "9a17baeee03596e08150b9412185d22c88e6850c0d3ef35dbcbcc91ac120d306",
+      "guides": 0,
+      "vods": 59
+    },
+    "63": {
+      "sha256": "ab18619952ef6218820ab71ff5d5d83fc26cfab4b09dcf014e480ee73c0b1f3a",
+      "guides": 0,
+      "general": 1,
+      "vods": 55
+    },
+    "64": {
+      "sha256": "4ca123d6c5a957ed3602c0d5c8386fd0a4a30d584b0f094a4266944d268c4243",
+      "guides": 0,
+      "vods": 84
+    },
+    "67": {
+      "sha256": "98b167275ade3684c74f2a848b778b7d05608036f97de7c672c71ca12bef7512",
+      "guides": 0,
+      "general": 1,
+      "vods": 71
+    },
+    "68": {
+      "sha256": "7fc9c33887e2b61a0836f93572c6c45129282c8fe3812912745eae8db1e3ec77",
+      "guides": 0,
+      "vods": 76
+    },
+    "69": {
+      "sha256": "ad2b96ea20f8e2c269733bfaebf77e9414e7ceb8c355f30bdf92001b7a6d9f30",
+      "guides": 2,
+      "general": 1,
+      "vods": 88
+    },
+    "72": {
+      "sha256": "941dbf659621eea8d36ebda2f458a7b76ed5b3c0372ee74bbdfd0b6c968a7dca",
+      "guides": 0,
+      "vods": 61
+    },
+    "74": {
+      "sha256": "135805292fc268b857d38f0c47d3d4bc17d20c550b225ce480f55f9a423a7c9a",
+      "guides": 0,
+      "general": 1,
+      "vods": 60
+    },
+    "75": {
+      "sha256": "3f9a0e02adeaaef6b2dd7e630a8efd463ffe03a815509ed17dad7b7f03bd0e32",
+      "guides": 0,
+      "general": 1,
+      "vods": 70
+    },
+    "76": {
+      "sha256": "5e1426a47d734c9510784b3961507a54ffe837ec0fd5b78d51369ac08c9cf31d",
+      "guides": 0,
+      "general": 1,
+      "vods": 72
+    },
+    "77": {
+      "sha256": "467e1c87b64c133f7d4fc98cc6c6b6d27d11e59a61931e204c3cdab36f910238",
+      "guides": 0,
+      "vods": 58
+    },
+    "78": {
+      "sha256": "18b560e0db1f2ad3bfb0c69ffafc70ab0e7aaaa9b9cb1a9b189f3e54889df793",
+      "guides": 0,
+      "vods": 56
+    },
+    "79": {
+      "sha256": "fde07759bd46780276afd6241810b62787cf8713ec6ae26fa2da43c1e4d91be5",
+      "guides": 0,
+      "general": 1,
+      "vods": 73
+    },
+    "80": {
+      "sha256": "36c528476586fe7b0fd7074728b2e0df2c0ec62632f25324a9c10bdf103a9919",
+      "guides": 0,
+      "general": 2,
+      "vods": 97
+    },
+    "81": {
+      "sha256": "8f65e6b16674c9f933a37bd7e0d0784d816eda817f327e4665226d6885ddad01",
+      "guides": 0,
+      "general": 1,
+      "vods": 74
+    },
+    "82": {
+      "sha256": "dc51aa63d623f2017c09079b57d7d1e1870358672b8d5818af10b9255da7498a",
+      "guides": 1,
+      "vods": 75
+    },
+    "83": {
+      "sha256": "fe246a1905f921a0c9dc60e331805f9e99232374184b77b6fe8049d4e4d5c5b2",
+      "guides": 0,
+      "vods": 57
+    },
+    "84": {
+      "sha256": "16e5266e45441e8d9c611bc9e0a5b63fc313ff8c6a923d6c154f5a9a4d935302",
+      "guides": 33,
+      "general": 2,
+      "vods": 78
+    },
+    "85": {
+      "sha256": "cc0e51f82ebb4c7b524bb56f2c21acbebfb4920d83f37c4d6221383a93f7ebfc",
+      "guides": 0,
+      "general": 1,
+      "vods": 66
+    },
+    "86": {
+      "sha256": "656b042f893b304529d9b9bd16b869aba6029c6f7f6ac6b07e70d569788e4291",
+      "guides": 3,
+      "general": 1,
+      "vods": 73
+    },
+    "89": {
+      "sha256": "15e216af1b75ec45ccdc251a8d1d688a077ed3d2b0a286608c8cd04e48b5a0fc",
+      "guides": 0,
+      "general": 1,
+      "vods": 33
+    },
+    "90": {
+      "sha256": "3ede52abd8c17ea588dbe523430f1bbe14edd0beca36b13e48c5c9e5bf03df4c",
+      "guides": 4,
+      "general": 1,
+      "vods": 47
+    },
+    "91": {
+      "sha256": "462324e561c97bcebd203721c6b81cd5e319ee5d327c82579ae079438fdb8fdd",
+      "guides": 3,
+      "vods": 75
+    },
+    "92": {
+      "sha256": "a91e4f8a73d352e5ac7abe7d734409ec9899cf7977611a96cf2213634efec2de",
+      "guides": 20,
+      "general": 1,
+      "vods": 143
+    },
+    "96": {
+      "sha256": "c615e95c55983d8fcd14eee33049032d3a90b42879b256069596ee2d6ff236ef",
+      "guides": 0,
+      "general": 1,
+      "vods": 56
+    },
+    "98": {
+      "sha256": "5a4f091ff17a0c9fd860bfaf4b518a7751c53b1e7ee95dff3590b998f75e69e4",
+      "guides": 0,
+      "vods": 72
+    },
+    "99": {
+      "sha256": "bf10a66b51a70f63ad06c882b45ed6e6b78702270bd33d7cb63c40a9dc618ad0",
+      "guides": 4,
+      "general": 2,
+      "vods": 54
+    },
+    "101": {
+      "sha256": "023536122f7a35998f56dfb68474a5edb4d4567d822a39dcd407e9477c1cc519",
+      "guides": 4,
+      "general": 2,
+      "vods": 57
+    },
+    "102": {
+      "sha256": "c9993466cdc65c204b37cbd24a15a0dc6d8f12ff490c82c708e6ec7b587b39fe",
+      "guides": 0,
+      "vods": 54
+    },
+    "103": {
+      "sha256": "5a14fb9b4bc4cc0655e177f24aeab8ea1f749dce112334a86581a18c72578119",
+      "guides": 26,
+      "general": 1,
+      "vods": 231
+    },
+    "104": {
+      "sha256": "9a8e7be123086b82c79e0dd3ea493a703c336beb4f1a47cd8eb6b786bba47074",
+      "guides": 0,
+      "general": 1,
+      "vods": 61
+    },
+    "105": {
+      "sha256": "5266afd4d7384992ffb5852df8899c55e6bf598be16cd35f8244f25d458c3f0a",
+      "guides": 4,
+      "general": 1,
+      "vods": 71
+    },
+    "106": {
+      "sha256": "c5e49942c23da23180a31253bb2215c2987f3eeb590fa64704fe21299147eb40",
+      "guides": 2,
+      "general": 1,
+      "vods": 66
+    },
+    "107": {
+      "sha256": "ddea9a780a48a7f82021d6b57616da10c0b55479b5c67c58080c198cbc8258cf",
+      "guides": 0,
+      "vods": 74
+    },
+    "110": {
+      "sha256": "29672c4824268545b5858a740fa0e9acca4a5247129c3e59ce508aeb7e0f59db",
+      "guides": 0,
+      "vods": 79
+    },
+    "111": {
+      "sha256": "8309ebaeaaaf7c0467c23313dd1dfb00295d8b32d9e71e62234a817a3b366091",
+      "guides": 0,
+      "vods": 52
+    },
+    "112": {
+      "sha256": "061b90cf0f8624178f4dfd60dc2b44038560f78692ad9b9c795f502a31a7dbb6",
+      "guides": 5,
+      "general": 1,
+      "vods": 58
+    },
+    "113": {
+      "sha256": "16c81b3764d5c43809efe96dabcd895f582fdd7c1ed1c761b67f65fa8395971e",
+      "guides": 0,
+      "vods": 71
+    },
+    "114": {
+      "sha256": "1e914e526a3149e7f3605eed97a53b4da99435c822b019bbf4501b86179096da",
+      "guides": 7,
+      "general": 1,
+      "vods": 65
+    },
+    "115": {
+      "sha256": "29f7857a9ff9da6f9e524c8d33f9ecbbff77693ae3f784ebb85a5b329c7dae66",
+      "guides": 0,
+      "vods": 46
+    },
+    "117": {
+      "sha256": "9c315d8b43882a7a0b7484101a36304f7ebf26e0a0239f2e6e25b97f07ebde69",
+      "guides": 0,
+      "general": 1,
+      "vods": 61
+    },
+    "119": {
+      "sha256": "2b927a300d91bcf6a52468012e9faadc327e3fa072fa2d48e336f5980e8bcf15",
+      "guides": 1,
+      "general": 1,
+      "vods": 58
+    },
+    "120": {
+      "sha256": "28b67bcb3830b4d830a2b6127296f485045909331b0ee2d2f0489e7fadc68a8a",
+      "guides": 0,
+      "general": 1,
+      "vods": 38
+    },
+    "121": {
+      "sha256": "fb81ba2bf0e12e99753e577b19af6eacba1cf78e6e23b537035cf37cd197bed0",
+      "guides": 0,
+      "general": 1,
+      "vods": 50
+    },
+    "122": {
+      "sha256": "75e01ccc65f76a0b5f0709e8764aa9cada5f2c32efe5f779361f3ed9ba22384d",
+      "guides": 11,
+      "general": 2,
+      "vods": 78
+    },
+    "126": {
+      "sha256": "3dc1ef0904e720f151b9ca6d5e34754b71444499460fae171db8b2bbec25fc53",
+      "guides": 0,
+      "general": 1,
+      "vods": 101
+    },
+    "127": {
+      "sha256": "8ec1d489724164ccbf4d86bcc1d7c8a1ef930dc1569bce5f39f1eff88a04f13a",
+      "guides": 2,
+      "vods": 64
+    },
+    "131": {
+      "sha256": "fa9b990dba6cf4d19c94171bc4bfffd8f492ea7fe0f96dbbba31526cf5e5d7af",
+      "guides": 2,
+      "general": 2,
+      "vods": 72
+    },
+    "133": {
+      "sha256": "322243030757c111156cc25d7b7957b565281ac948ca4b9c33c4cc3bda5f54a3",
+      "guides": 0,
+      "vods": 74
+    },
+    "134": {
+      "sha256": "217ff6379d530e0c5397c93366958ce7daadbc520b14e92451563e371cd42c2c",
+      "guides": 28,
+      "general": 1,
+      "vods": 54
+    },
+    "136": {
+      "sha256": "b81f8cbd8e03fe9dd68c5d1e765dd62917acf78f1bfe5c287486de5c6efe9de8",
+      "guides": 2,
+      "general": 1,
+      "vods": 56
+    },
+    "141": {
+      "sha256": "51d6691af125d7bcf6e55cc64aff468f029b8b26b737712f185e4fa4b50db154",
+      "guides": 0,
+      "general": 1,
+      "vods": 51
+    },
+    "142": {
+      "sha256": "2d4c96ab0b262a6bda237363c7f7cda470d053d5fcce3308b4162a8db79f4470",
+      "guides": 4,
+      "general": 1,
+      "vods": 66
+    },
+    "143": {
+      "sha256": "e8e72bfa446903481163c094f15dc0a8ffa7861489ee46fe86b831318961ea13",
+      "guides": 0,
+      "general": 1,
+      "vods": 55
+    },
+    "145": {
+      "sha256": "f73b45db7b4790e8d8752d6fbc678930823f1525f7daa039fbc5786dba8345a8",
+      "guides": 1,
+      "vods": 83
+    },
+    "147": {
+      "sha256": "f42f390385f769ab80d64b8799da88ada5a8b63b3f152a933dfcc80303ca6bd1",
+      "guides": 0,
+      "general": 1,
+      "vods": 45
+    },
+    "150": {
+      "sha256": "9942d5eb727981e5693215d5a45f7e859b9c66891595112e8c63181c25fc3af1",
+      "guides": 0,
+      "general": 1,
+      "vods": 54
+    },
+    "154": {
+      "sha256": "f090d3f1ff3790f81514a6bdb0c4146017623f95eccf92a2ae28828e2931b9b5",
+      "guides": 0,
+      "general": 1,
+      "vods": 73
+    },
+    "157": {
+      "sha256": "84b204a24822ca1c21036d1852d93bc9c3a417c50a4391fd6695dcfddfa08e1c",
+      "guides": 3,
+      "general": 3,
+      "vods": 84
+    },
+    "161": {
+      "sha256": "1037025d3ab672a66abe3639c33cefd0c1bc0aff8578d9eddbb0347a55cad5ab",
+      "guides": 1,
+      "general": 2,
+      "vods": 51
+    },
+    "163": {
+      "sha256": "88b9e0b5e185f438a7c01851bb74222c7d1e98ba34f77eae4dc843f1e126b2e4",
+      "guides": 3,
+      "general": 1,
+      "vods": 64
+    },
+    "164": {
+      "sha256": "e622cf669f40307eb2cbbacbd9d2a61fd717df8b5fe8037209d5c9c40a9b5127",
+      "guides": 4,
+      "vods": 80
+    },
+    "166": {
+      "sha256": "28aa7927fea82091b987f250f583db279be7e9958451c7246514822490792e38",
+      "guides": 2,
+      "vods": 70
+    },
+    "200": {
+      "sha256": "fbb5f5faf9690c0f188366828c933c1db139fe9cabf6ab061b1178624d03ff44",
+      "guides": 0,
+      "general": 1,
+      "vods": 66
+    },
+    "201": {
+      "sha256": "61656f66a2c43427f3ed89e7f30122958ae7a7b06dc8eef3e97204a33b271033",
+      "guides": 0,
+      "general": 1,
+      "vods": 29
+    },
+    "202": {
+      "sha256": "5bab515917b7fea7088daf21ff31bffc8449175af68cb955fb4856091eb9cfbd",
+      "guides": 10,
+      "general": 1,
+      "vods": 81
+    },
+    "203": {
+      "sha256": "4934d9f1f26ccd67580975398e132a16a04c94b52baee7f2108ee936bf099c9f",
+      "guides": 0,
+      "general": 1,
+      "vods": 53
+    },
+    "221": {
+      "sha256": "19906ffd9b48d1c8af20e8e13b5460f46eccecbd4936b3c602f1c7bd83e4c19a",
+      "guides": 1,
+      "general": 1,
+      "vods": 61
+    },
+    "222": {
+      "sha256": "290bd5dea683b68643514496354f0f853cabc21439d5c0c91b7596809569192b",
+      "guides": 1,
+      "general": 1,
+      "vods": 41
+    },
+    "223": {
+      "sha256": "02a9f866007baf9a8b13dec685eb39e1ee66c43279a781934c5ea05868bf5b4d",
+      "guides": 0,
+      "general": 1,
+      "vods": 51
+    },
+    "233": {
+      "sha256": "9ef403bf685dad042a8b385a949f6661c241ed573f578e23038f21c6548db9d5",
+      "guides": 1,
+      "general": 1,
+      "vods": 66
+    },
+    "234": {
+      "sha256": "d8cab2d250271b886eb0edc4ccebe1680fb906ea897d2581032a7886ae4ec9ef",
+      "guides": 0,
+      "general": 1,
+      "vods": 81
+    },
+    "235": {
+      "sha256": "0dc43be33cc31bb31b8746d22b19f4449454f35d5c338edaceb9f7fd29828bd3",
+      "guides": 0,
+      "vods": 49
+    },
+    "236": {
+      "sha256": "efb87f13a5528605a76fc05429c94c59bb146d63a3614bb66c4b3749ed469324",
+      "guides": 1,
+      "general": 1,
+      "vods": 68
+    },
+    "238": {
+      "sha256": "79916217ac6dc4cf269752d634f2b581249b47d3ac54cc6d3bac1f21a1866f50",
+      "guides": 29,
+      "general": 1,
+      "vods": 320
+    },
+    "240": {
+      "sha256": "e4774d5e3c53b426b785db6c2b8585de9d458c06b224c7d01eb769101e558252",
+      "guides": 0,
+      "general": 1,
+      "vods": 66
+    },
+    "245": {
+      "sha256": "42a7b7de5366717fbdaeb3ec75ec471fa31f2d0199bb400b49bf8385044ec8d6",
+      "guides": 4,
+      "general": 2,
+      "vods": 75
+    },
+    "246": {
+      "sha256": "9fa9c838bd4ef18f116fee2489357f76633af8050754945bab2b9699bdd953b7",
+      "guides": 3,
+      "general": 1,
+      "vods": 108
+    },
+    "254": {
+      "sha256": "272241a5c8fbc8ce5861ff85f8c2b06261a1115dbadfbbe575d0b90a68c58cd3",
+      "guides": 0,
+      "vods": 49
+    },
+    "266": {
+      "sha256": "16a5f87cddc59adcc23ab450e28856207220d4155e67b4b4e3d5731fad06839e",
+      "guides": 0,
+      "general": 1,
+      "vods": 136
+    },
+    "267": {
+      "sha256": "466038aca416551c0efecd519ff3eb76e86be499632ebd11dc6965fd741b1edc",
+      "guides": 0,
+      "vods": 44
+    },
+    "268": {
+      "sha256": "62147efbb6cada3f3042cb9978e8d654ffc18e3ea286b03e2d8a15b360eb00b0",
+      "guides": 1,
+      "general": 1,
+      "vods": 59
+    },
+    "350": {
+      "sha256": "dad2420dd5fbb422bca89b1b204090279f5478e5e519d48375c9aa300fd21a88",
+      "guides": 0,
+      "general": 1,
+      "vods": 33
+    },
+    "360": {
+      "sha256": "22de439649c15f93a996d2a93fea1e58dd0d8bce9871db8621db5520c7ef38e8",
+      "guides": 0,
+      "general": 1,
+      "vods": 80
+    },
+    "412": {
+      "sha256": "b2dceff580038d64b0d4c3297bc58b3b966f19d77d6afe9c536979c20dfe4937",
+      "guides": 3,
+      "general": 1,
+      "vods": 36
+    },
+    "420": {
+      "sha256": "25d0d2793486e547b7b0653bbb523c42e7110798a1b08b49b1b0e0a3b9bf8d2f",
+      "guides": 0,
+      "vods": 40
+    },
+    "421": {
+      "sha256": "44a071c4820c5a03ac56975b5f941c1a5babd258cc1ea4417ab584caec58effa",
+      "guides": 0,
+      "general": 1,
+      "vods": 55
+    },
+    "427": {
+      "sha256": "9751699b4c641540f54ce1179ded264c61b388e5dbd50def503f6d0daa15bfcb",
+      "guides": 0,
+      "general": 1,
+      "vods": 71
+    },
+    "429": {
+      "sha256": "91303d3f8cb8be1258bc5c9f88e431197ef8704217e119f917ec6403018e1227",
+      "guides": 0,
+      "general": 1,
+      "vods": 53
+    },
+    "432": {
+      "sha256": "5be37af54e0fb376d199fdadcb4a50929305b5385e804d5dd0126ab111cdaaf8",
+      "guides": 0,
+      "general": 1,
+      "vods": 34
+    },
+    "497": {
+      "sha256": "398ca8bc63c4a40eab4cc9623876218a15aff3ab3e940208d543d8a76b2752ae",
+      "guides": 0,
+      "general": 1,
+      "vods": 37
+    },
+    "498": {
+      "sha256": "39814a1555e5e3b6334a76b94cece77861c6f43210f2ec7a670725d502650682",
+      "guides": 0,
+      "vods": 36
+    },
+    "516": {
+      "sha256": "2dbfa7b1a06a817f419a6bfecf18317aa669bffe26b03ca780ef45493b7edccd",
+      "guides": 0,
+      "general": 1,
+      "vods": 63
+    },
+    "517": {
+      "sha256": "66e92ba00c34887649c8b3c582a6f1eb9d7108cef09e67e2f626b201d0866995",
+      "guides": 4,
+      "vods": 88
+    },
+    "518": {
+      "sha256": "7846f3d92d08f32ade51b9619ac72b25e567616e5437de04e03c01f63316b603",
+      "guides": 0,
+      "vods": 68
+    },
+    "523": {
+      "sha256": "029ce54766c33646a20daeb1ffd7329b218bb420fea06cffd1b6ab06666e64cb",
+      "guides": 0,
+      "general": 1,
+      "vods": 42
+    },
+    "526": {
+      "sha256": "47ae58f7e90b8fa6fb5245ba51a4b51659f90bbb51f348668c1a948ff292892b",
+      "guides": 0,
+      "general": 1,
+      "vods": 38
+    },
+    "555": {
+      "sha256": "8b8cf61d56bac871ec6c6a0368c180f4b1ac3642ba53fc6719dad52730492acd",
+      "guides": 0,
+      "general": 1,
+      "vods": 57
+    },
+    "711": {
+      "sha256": "1e5ab7942196774cfe02745da94efd1d140bd3ea5bca63f9f60eebaf5d1abdc2",
+      "guides": 5,
+      "general": 1,
+      "vods": 43
+    },
+    "777": {
+      "sha256": "fb88b0bda57c5c3fe59323b34bb193898f026a5b54396bc17912debbb7ef8a6e",
+      "guides": 4,
+      "vods": 75
+    },
+    "799": {
+      "sha256": "eea43cac9ff8aef96ec6d3f007a2e8211f9b0a02a98d7d7f5c373961a3960cae",
+      "guides": 51,
+      "general": 1,
+      "vods": 106
+    },
+    "800": {
+      "sha256": "bb375a1181d93f60d0b234edfb203be3d0b94eccb4d7b7e943d85bfebbf6b188",
+      "guides": 2,
+      "vods": 84
+    },
+    "804": {
+      "sha256": "9fa67caef77dcfb2baf14ba5dce1e94a4e2eab1efa47722fe3f604da8b89fd91",
+      "guides": 0,
+      "general": 1,
+      "vods": 65
+    },
+    "805": {
+      "sha256": "5732dd43f47fd56dd2ff4c9aff9c1db3db2fdc2c0bc65e0a700a08f5e2e194ae",
+      "guides": 3,
+      "general": 1,
+      "vods": 46
+    },
+    "875": {
+      "sha256": "c87cdef1c79f43c73d647a4149d5991f816bad29ae49c9e1311245e1917858ef",
+      "guides": 3,
+      "general": 1,
+      "vods": 63
+    },
+    "876": {
+      "sha256": "167040cfedb0bb48f48e7e58678552b5ebf9cc1212f1ca76b7110db85192f9e5",
+      "guides": 0,
+      "general": 1,
+      "vods": 41
+    },
+    "887": {
+      "sha256": "5833663a90bce481e671b66c0fbdc3c23d1a1a8d331153a1872152537d016730",
+      "guides": 0,
+      "general": 1,
+      "vods": 74
+    },
+    "888": {
+      "sha256": "5dbc3dbcf8cf36b294e2a8e87d7d1dc2b6bd89e57948099ffeaf56e0feb680dc",
+      "guides": 0,
+      "general": 1,
+      "vods": 24
+    },
+    "893": {
+      "sha256": "47c7ebad47905294879b2c7fcd197252f85b3e3f86bf7134bf2b5a1725c02132",
+      "guides": 3,
+      "general": 1,
+      "vods": 76
+    },
+    "895": {
+      "sha256": "f444f54b5ed568fd7b36b99aad8aa893f408a5341318b5c1885249b3ebc04862",
+      "guides": 0,
+      "general": 1,
+      "vods": 35
+    },
+    "897": {
+      "sha256": "b01dd37fe93ab59914617c5ed60248c4cc2d1d72c2b072fb5bc37984bd06ab3d",
+      "guides": 0,
+      "vods": 71
+    },
+    "901": {
+      "sha256": "5d448ffe41321a0226ebb49e13b9f88679c47bacf7e1a2eca07258c96e42e4e5",
+      "guides": 1,
+      "vods": 104
+    },
+    "902": {
+      "sha256": "5d1fd6d6b11330c81171c92927bde6f7c250302458ce3c5adfe16372a89b8d1e",
+      "guides": 0,
+      "general": 1,
+      "vods": 35
+    },
+    "904": {
+      "sha256": "18371eb1c6bc086f2eb127b4201e938323a3563bcda87905e5531a24bd644d04",
+      "guides": 0,
+      "general": 1,
+      "vods": 72
+    },
+    "910": {
+      "sha256": "9aedddbd85ad424b54fc8c011701da65448618bba084fb8e9a617938edde33a5",
+      "guides": 3,
+      "general": 1,
+      "vods": 63
+    },
+    "950": {
+      "sha256": "fee36b1fabf027cadead8f1a93f82b7884165605de8f2dc21fee915f7dd26a83",
+      "guides": 0,
+      "vods": 81
+    }
+  }
+}
