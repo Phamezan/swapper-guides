@@ -861,7 +861,8 @@
         "5WQlyqszPIw",
         "kV6nPflQH7A",
         "8DSCzdyyWz4",
-        "FhTyNTSEDBg"
+        "FhTyNTSEDBg",
+        "LUpRTQAM1is"
       ],
       "complete": true
     },
@@ -4258,7 +4259,9 @@
         "D2vD_fQIpUU",
         "CIHx1vWf_F0",
         "FQaYDlOpqb0",
-        "kqLiSVMHgaY"
+        "kqLiSVMHgaY",
+        "7bMzCyIbeEs",
+        "Pf4cyq1-NOw"
       ],
       "complete": true
     },
@@ -4992,7 +4995,8 @@
         "70qWgry0Ym8",
         "T13fPDjT8Fc",
         "Q4QveOC754I",
-        "rhR2qKb2anA"
+        "rhR2qKb2anA",
+        "Klc1GDLdyK8"
       ],
       "complete": true
     },
@@ -35478,7 +35482,8 @@
         "fqvYYIRjJpc",
         "So8MftRbcNE",
         "x0JOaNq2DVs",
-        "lKZsRxxCYNk"
+        "lKZsRxxCYNk",
+        "ekF71PGvKN0"
       ],
       "complete": true
     },
@@ -110907,7 +110912,14 @@
         "cg7xIcInn9w",
         "u3YoS5CfpQY",
         "8ky2EUvKYdw",
-        "p8huFV-AF7k"
+        "p8huFV-AF7k",
+        "sdiB99rvlGc",
+        "VghzhpCavW8",
+        "YiN5xCPcXzc",
+        "N8EFQjJYXKw",
+        "KWtcCjoGg6Y",
+        "T8KkkYOcj9U",
+        "idx7NlGGYpU"
       ],
       "complete": true
     },
@@ -129811,7 +129823,8 @@
         "xkXOIfdXCLY",
         "6D4twva_-gE",
         "zAPnfvmrEU0",
-        "SM-uHIMPIbY"
+        "SM-uHIMPIbY",
+        "oDaIxnh6_DM"
       ],
       "complete": true
     },
@@ -135146,7 +135159,8 @@
         "bEsD5XaeVE0",
         "mm_0L48_REE",
         "TBqnvhhHMKg",
-        "KBm4LpA4Y0g"
+        "KBm4LpA4Y0g",
+        "fLjfEW6YOYk"
       ],
       "complete": true
     },
@@ -135526,7 +135540,8 @@
         "mQaR21LFXH8",
         "MSMPObG9lQI",
         "K25dJhz1I14",
-        "2d1tHAkWKAg"
+        "2d1tHAkWKAg",
+        "ifD9kfuzyp0"
       ],
       "complete": true
     },
@@ -1228193,6 +1228208,126 @@
       "uploadDate": "20261216",
       "order": 5,
       "durationSec": 667
+    },
+    "LUpRTQAM1is": {
+      "id": "LUpRTQAM1is",
+      "title": "Ahri Mid vs Syndra - EUW Challenger Patch 26.24",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261216",
+      "order": 1,
+      "durationSec": 1722
+    },
+    "7bMzCyIbeEs": {
+      "id": "7bMzCyIbeEs",
+      "title": "Zed SOLO KILLS Yone | TW Master Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261216",
+      "order": 1,
+      "durationSec": 13
+    },
+    "Pf4cyq1-NOw": {
+      "id": "Pf4cyq1-NOw",
+      "title": "Zed Jungle vs Qiyana - EUW Challenger Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261216",
+      "order": 2,
+      "durationSec": 1668
+    },
+    "Klc1GDLdyK8": {
+      "id": "Klc1GDLdyK8",
+      "title": "MID.GG: [ LegitKorea ] Ahri MID vs Yone | NA MASTER | LOL Season 2026",
+      "channel": "UCE0Lc9IJigVbujM51FqkMwg",
+      "uploadDate": "20261216",
+      "order": 1,
+      "durationSec": 1783
+    },
+    "ekF71PGvKN0": {
+      "id": "ekF71PGvKN0",
+      "title": "Gangplank vs Cassiopeia Top - KR Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261216",
+      "order": 1,
+      "durationSec": 2220
+    },
+    "sdiB99rvlGc": {
+      "id": "sdiB99rvlGc",
+      "title": "Vel'Koz Bot vs Ezreal - BR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261216",
+      "order": 1,
+      "durationSec": 1710
+    },
+    "VghzhpCavW8": {
+      "id": "VghzhpCavW8",
+      "title": "Hwei Mid vs Jayce - EUW Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261216",
+      "order": 2,
+      "durationSec": 1700
+    },
+    "YiN5xCPcXzc": {
+      "id": "YiN5xCPcXzc",
+      "title": "Nunu & Willump Jungle vs Kha'Zix - EUW Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261216",
+      "order": 3,
+      "durationSec": 1716
+    },
+    "N8EFQjJYXKw": {
+      "id": "N8EFQjJYXKw",
+      "title": "Zaahen Top vs Gangplank - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261216",
+      "order": 4,
+      "durationSec": 1596
+    },
+    "KWtcCjoGg6Y": {
+      "id": "KWtcCjoGg6Y",
+      "title": "Skarner Jungle vs Sylas - EUW Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261216",
+      "order": 5,
+      "durationSec": 1722
+    },
+    "T8KkkYOcj9U": {
+      "id": "T8KkkYOcj9U",
+      "title": "Cho'Gath Jungle vs Talon - BR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261216",
+      "order": 6,
+      "durationSec": 1855
+    },
+    "idx7NlGGYpU": {
+      "id": "idx7NlGGYpU",
+      "title": "Zed Mid vs Twisted Fate - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261216",
+      "order": 7,
+      "durationSec": 1608
+    },
+    "oDaIxnh6_DM": {
+      "id": "oDaIxnh6_DM",
+      "title": "I BROKE THE DAMAGE CHARTS WITH KLEPTOMANCY ZAAHEN! (100K DAMAGE WTF?)",
+      "channel": "UCaGzBvuWK_FtOSyt2CXAp7A",
+      "uploadDate": "20261216",
+      "order": 1,
+      "durationSec": 1953
+    },
+    "fLjfEW6YOYk": {
+      "id": "fLjfEW6YOYk",
+      "title": "In This Town, Never Miss a Beat #Roblox",
+      "channel": "UCGZSita438Rw3GnkLTrsX7w",
+      "uploadDate": "20261216",
+      "order": 1,
+      "durationSec": 14
+    },
+    "ifD9kfuzyp0": {
+      "id": "ifD9kfuzyp0",
+      "title": "THIS IS THE BEST JUNGLER TO CLIMB RIGHT NOW",
+      "channel": "UCnzE2sjqXiJLEHb6S1ioB-g",
+      "uploadDate": "20261216",
+      "order": 1,
+      "durationSec": 1134
     }
   }
 }
