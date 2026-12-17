@@ -4265,7 +4265,8 @@
         "7bMzCyIbeEs",
         "Pf4cyq1-NOw",
         "uD1pNDayazU",
-        "4Xg4Hbom34k"
+        "4Xg4Hbom34k",
+        "BTtRwwOULKE"
       ],
       "complete": true
     },
@@ -5000,7 +5001,8 @@
         "T13fPDjT8Fc",
         "Q4QveOC754I",
         "rhR2qKb2anA",
-        "Klc1GDLdyK8"
+        "Klc1GDLdyK8",
+        "gOmLHHBCILU"
       ],
       "complete": true
     },
@@ -16497,7 +16499,8 @@
         "av99aKMgwng",
         "wDnAJy6t8_Y",
         "1mL_5awBKVE",
-        "QIe7Ft2ykJo"
+        "QIe7Ft2ykJo",
+        "Cu7nDu5Gn7E"
       ],
       "complete": true
     },
@@ -35489,7 +35492,10 @@
         "x0JOaNq2DVs",
         "lKZsRxxCYNk",
         "ekF71PGvKN0",
-        "JbTE5JIK_fk"
+        "JbTE5JIK_fk",
+        "pzyceuHNx0E",
+        "G2kqjHZojF0",
+        "4o33bTnPUZ4"
       ],
       "complete": true
     },
@@ -110931,7 +110937,14 @@
         "iYYhmQsT5-s",
         "0j4Q3Dd7PpU",
         "kJJWwvpYyV0",
-        "HZtmIN1mJis"
+        "HZtmIN1mJis",
+        "1TbDia-G9kY",
+        "g1YFEMvVEfU",
+        "9oAqcgBsi7o",
+        "QE1YyefwRuA",
+        "ZfuncQkWqMQ",
+        "D376FZxTgBk",
+        "Ea1lBcBbfqs"
       ],
       "complete": true
     },
@@ -1228499,6 +1228512,110 @@
       "uploadDate": "20261217",
       "order": 1,
       "durationSec": 157
+    },
+    "BTtRwwOULKE": {
+      "id": "BTtRwwOULKE",
+      "title": "Zed Mid vs Akali - EUW Grandmaster Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261217",
+      "order": 1,
+      "durationSec": 1635
+    },
+    "gOmLHHBCILU": {
+      "id": "gOmLHHBCILU",
+      "title": "MID.GG: [ LegitKorea ] Ahri TOP vs Draven | NA MASTER | LOL Season 2026",
+      "channel": "UCE0Lc9IJigVbujM51FqkMwg",
+      "uploadDate": "20261217",
+      "order": 1,
+      "durationSec": 930
+    },
+    "Cu7nDu5Gn7E": {
+      "id": "Cu7nDu5Gn7E",
+      "title": "Deft Jinx vs Zeri [ ADC ] Korea Grandmaster 1861 LP | Patch 26.24 ✅",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261217",
+      "order": 1,
+      "durationSec": 756
+    },
+    "pzyceuHNx0E": {
+      "id": "pzyceuHNx0E",
+      "title": "Corki vs Ezreal ADC - EUW Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261217",
+      "order": 1,
+      "durationSec": 1816
+    },
+    "G2kqjHZojF0": {
+      "id": "G2kqjHZojF0",
+      "title": "Nidalee vs Qiyana Jungle - EUW Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261217",
+      "order": 2,
+      "durationSec": 1606
+    },
+    "4o33bTnPUZ4": {
+      "id": "4o33bTnPUZ4",
+      "title": "Caitlyn vs Yunara ADC - EUW Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261217",
+      "order": 3,
+      "durationSec": 2011
+    },
+    "1TbDia-G9kY": {
+      "id": "1TbDia-G9kY",
+      "title": "Zoe Mid vs Yone - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261217",
+      "order": 1,
+      "durationSec": 1899
+    },
+    "g1YFEMvVEfU": {
+      "id": "g1YFEMvVEfU",
+      "title": "Camille Support vs Rell - TW Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261217",
+      "order": 2,
+      "durationSec": 1784
+    },
+    "9oAqcgBsi7o": {
+      "id": "9oAqcgBsi7o",
+      "title": "Kayle Top vs Jax - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261217",
+      "order": 3,
+      "durationSec": 1701
+    },
+    "QE1YyefwRuA": {
+      "id": "QE1YyefwRuA",
+      "title": "Udyr Jungle vs Vi - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261217",
+      "order": 4,
+      "durationSec": 1574
+    },
+    "ZfuncQkWqMQ": {
+      "id": "ZfuncQkWqMQ",
+      "title": "Kog'Maw ADC vs Yunara - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261217",
+      "order": 5,
+      "durationSec": 1800
+    },
+    "D376FZxTgBk": {
+      "id": "D376FZxTgBk",
+      "title": "Zyra Jungle vs Bel'Veth - TW Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261217",
+      "order": 6,
+      "durationSec": 1505
+    },
+    "Ea1lBcBbfqs": {
+      "id": "Ea1lBcBbfqs",
+      "title": "Brand Bot vs Ezreal - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261217",
+      "order": 7,
+      "durationSec": 1821
     }
   }
 }
