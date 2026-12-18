@@ -867,7 +867,8 @@
         "XgzT7O3WaHA",
         "3IQqwYWCTMc",
         "DSxKyXMzGEE",
-        "gzbQvkkp20Q"
+        "gzbQvkkp20Q",
+        "KUduzPtJ-cw"
       ],
       "complete": true
     },
@@ -4275,7 +4276,10 @@
         "oY-uADhiai8",
         "Im1VeANX5LY",
         "4yHdyMMH0WY",
-        "Cx8w7xJ0r0k"
+        "Cx8w7xJ0r0k",
+        "z5W9nGWe6zI",
+        "ZyWCcPLVIVk",
+        "AqMc1jFfPWU"
       ],
       "complete": true
     },
@@ -5013,7 +5017,8 @@
         "Klc1GDLdyK8",
         "gOmLHHBCILU",
         "DFfg9gSayGQ",
-        "msdaJkIXvlo"
+        "msdaJkIXvlo",
+        "zhfuUW339ZI"
       ],
       "complete": true
     },
@@ -16514,7 +16519,8 @@
         "Cu7nDu5Gn7E",
         "z5VfdiXJSCE",
         "Lj4oSIKhcUw",
-        "qYPuhzbGMSA"
+        "qYPuhzbGMSA",
+        "gUe3FKLTNtQ"
       ],
       "complete": true
     },
@@ -110985,7 +110991,16 @@
         "JInV2HUDEYU",
         "hWXaTnkWLOI",
         "LwyrEeoPJiI",
-        "HFgjQ9GPH2E"
+        "HFgjQ9GPH2E",
+        "5khQNG40KyE",
+        "3qUVfRq4TOg",
+        "FkQGRUrKDBM",
+        "e_2R0UVSHSg",
+        "1CuNZ907eLo",
+        "Pw8xqGFaD-U",
+        "TW3qXOss7ao",
+        "0v6RPdFLoLs",
+        "opu9W368UtY"
       ],
       "complete": true
     },
@@ -125965,7 +125980,9 @@
         "S2Y3ppmho74",
         "4oNThCBfWq4",
         "oSK7wS_INGg",
-        "CNJ_0449yWA"
+        "CNJ_0449yWA",
+        "kwulBFbWjxc",
+        "TlMR_dKc5TE"
       ],
       "complete": true
     },
@@ -129897,7 +129914,8 @@
         "zAPnfvmrEU0",
         "SM-uHIMPIbY",
         "oDaIxnh6_DM",
-        "lBVLWzrvCQw"
+        "lBVLWzrvCQw",
+        "UrxYkZ2IBO4"
       ],
       "complete": true
     },
@@ -134349,7 +134367,12 @@
         "_YYNIi_ai40",
         "qL0vcZIet5Q",
         "cwi0SA1ReXk",
-        "55InFH7dQrQ"
+        "55InFH7dQrQ",
+        "4SxiOM0objc",
+        "uZp--KyTaUE",
+        "x5uF1-5Vayc",
+        "a9Wcn4Vt3RU",
+        "EapT5SnVDSE"
       ],
       "complete": true
     },
@@ -135629,7 +135652,8 @@
         "K25dJhz1I14",
         "2d1tHAkWKAg",
         "ifD9kfuzyp0",
-        "X586QZOW0O4"
+        "X586QZOW0O4",
+        "8jr3gX7rB68"
       ],
       "complete": true
     },
@@ -136660,7 +136684,9 @@
         "H6Ac6lPmMfc",
         "6m9CHbzTwHk",
         "tYM8ShZB_is",
-        "TLkhMkAeb9s"
+        "TLkhMkAeb9s",
+        "7wrgGepabHM",
+        "6KPV4JEMKC0"
       ],
       "complete": true
     }
@@ -1229129,6 +1229155,214 @@
       "uploadDate": "20261218",
       "order": 1,
       "durationSec": 0
+    },
+    "KUduzPtJ-cw": {
+      "id": "KUduzPtJ-cw",
+      "title": "Ahri Mid vs Sylas - EUW Challenger Patch 26.24",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 2004
+    },
+    "z5W9nGWe6zI": {
+      "id": "z5W9nGWe6zI",
+      "title": "Zed SOLO KILLS Yasuo | EUW Master Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 13
+    },
+    "ZyWCcPLVIVk": {
+      "id": "ZyWCcPLVIVk",
+      "title": "Zed Top vs Zoe - KR Grandmaster Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261218",
+      "order": 2,
+      "durationSec": 1745
+    },
+    "AqMc1jFfPWU": {
+      "id": "AqMc1jFfPWU",
+      "title": "Zed SOLO KILLS Ahri | EUW Master Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261218",
+      "order": 3,
+      "durationSec": 13
+    },
+    "zhfuUW339ZI": {
+      "id": "zhfuUW339ZI",
+      "title": "MID.GG: [ LegitKorea ] Ahri BOT vs Mel | NA GRANDMASTER | LOL Season 2026",
+      "channel": "UCE0Lc9IJigVbujM51FqkMwg",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 1692
+    },
+    "gUe3FKLTNtQ": {
+      "id": "gUe3FKLTNtQ",
+      "title": "Kindred vs Lee Sin Jungle [ NS Pyosik ] Korea Challenger 1980 LP | Patch 26.24",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 1581
+    },
+    "5khQNG40KyE": {
+      "id": "5khQNG40KyE",
+      "title": "Lux Mid vs Aurora - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 1535
+    },
+    "3qUVfRq4TOg": {
+      "id": "3qUVfRq4TOg",
+      "title": "Pantheon Top vs Naafiri - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 2,
+      "durationSec": 1825
+    },
+    "FkQGRUrKDBM": {
+      "id": "FkQGRUrKDBM",
+      "title": "Jayce Jungle vs Graves - TW Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 3,
+      "durationSec": 1689
+    },
+    "e_2R0UVSHSg": {
+      "id": "e_2R0UVSHSg",
+      "title": "Warwick Top vs Gnar (KT Sero) - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 4,
+      "durationSec": 1864
+    },
+    "1CuNZ907eLo": {
+      "id": "1CuNZ907eLo",
+      "title": "Swain Support vs Alistar - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 5,
+      "durationSec": 1860
+    },
+    "Pw8xqGFaD-U": {
+      "id": "Pw8xqGFaD-U",
+      "title": "Vayne ADC vs Viktor - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 6,
+      "durationSec": 1890
+    },
+    "TW3qXOss7ao": {
+      "id": "TW3qXOss7ao",
+      "title": "Karthus Jungle vs Qiyana - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 7,
+      "durationSec": 1760
+    },
+    "0v6RPdFLoLs": {
+      "id": "0v6RPdFLoLs",
+      "title": "Aurelion Sol Mid vs Yone - BR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 8,
+      "durationSec": 1816
+    },
+    "opu9W368UtY": {
+      "id": "opu9W368UtY",
+      "title": "Veigar Mid vs Sylas - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 9,
+      "durationSec": 1753
+    },
+    "kwulBFbWjxc": {
+      "id": "kwulBFbWjxc",
+      "title": "🛑 XiaoMing Aatrox vs Tryndamere - Completely DOMINATED Him from Start to Finish (Best Aatrox)",
+      "channel": "UCBnsdnhdPysrE0JCjQPn-QA",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 1113
+    },
+    "TlMR_dKc5TE": {
+      "id": "TlMR_dKc5TE",
+      "title": "🛑 XiaoMing Regional Master Aatrox vs. Yasuo — INSANE COMEBACK FROM A LOSING POSITION!",
+      "channel": "UCBnsdnhdPysrE0JCjQPn-QA",
+      "uploadDate": "20261218",
+      "order": 2,
+      "durationSec": 1765
+    },
+    "UrxYkZ2IBO4": {
+      "id": "UrxYkZ2IBO4",
+      "title": "I created an INFINITE gold glitch with Quinn top (NEW KLEPTOMANCY IS BROKEN)",
+      "channel": "UCaGzBvuWK_FtOSyt2CXAp7A",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 1436
+    },
+    "4SxiOM0objc": {
+      "id": "4SxiOM0objc",
+      "title": "Rank 1 Kai'sa : BROTHER ? WHY EVERYONE GO FOR ME ? LEAVE ME ALONE - Engsub ( vs Aphe )",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 1547
+    },
+    "uZp--KyTaUE": {
+      "id": "uZp--KyTaUE",
+      "title": "Rank 1 Ashe : His DAMAGE is LEGIT INSANE - Engsub ( vs Xayah )",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261218",
+      "order": 2,
+      "durationSec": 976
+    },
+    "x5uF1-5Vayc": {
+      "id": "x5uF1-5Vayc",
+      "title": "\"HanQL\" When 2255lp Ezreal Loss His Main, He Show Up with Zeri and Storming Botlane - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261218",
+      "order": 3,
+      "durationSec": 541
+    },
+    "a9Wcn4Vt3RU": {
+      "id": "a9Wcn4Vt3RU",
+      "title": "1500LP Aphelios : His Mechanic is so DAM BRUTAL, RECKLESS MACHINE - Engsub ( vs Kai'sa, Caitlyn )",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261218",
+      "order": 4,
+      "durationSec": 1463
+    },
+    "EapT5SnVDSE": {
+      "id": "EapT5SnVDSE",
+      "title": "\"Jz\" This Electrocute FULL AP ONE SHOT EZREAL STATEGY is BREAKING Challenger Elo - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261218",
+      "order": 5,
+      "durationSec": 1543
+    },
+    "8jr3gX7rB68": {
+      "id": "8jr3gX7rB68",
+      "title": "BEL'VETH IS ACTUALLY THANOS",
+      "channel": "UCnzE2sjqXiJLEHb6S1ioB-g",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 1321
+    },
+    "7wrgGepabHM": {
+      "id": "7wrgGepabHM",
+      "title": "i'm a happy elf",
+      "channel": "UCoO3LOWlgNi5A_oKlC9NUwQ",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 0
+    },
+    "6KPV4JEMKC0": {
+      "id": "6KPV4JEMKC0",
+      "title": "The Most Difficult Teemo Jungle Games Broxah Ever Played",
+      "channel": "UCoO3LOWlgNi5A_oKlC9NUwQ",
+      "uploadDate": "20261218",
+      "order": 2,
+      "durationSec": 2538
     }
   }
 }
