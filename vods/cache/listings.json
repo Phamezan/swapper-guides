@@ -865,7 +865,8 @@
         "LUpRTQAM1is",
         "H85fI9VV33A",
         "XgzT7O3WaHA",
-        "3IQqwYWCTMc"
+        "3IQqwYWCTMc",
+        "DSxKyXMzGEE"
       ],
       "complete": true
     },
@@ -4270,7 +4271,8 @@
         "BTtRwwOULKE",
         "QFrBBXfdS68",
         "hEbjNyWckx4",
-        "oY-uADhiai8"
+        "oY-uADhiai8",
+        "Im1VeANX5LY"
       ],
       "complete": true
     },
@@ -16506,7 +16508,8 @@
         "1mL_5awBKVE",
         "QIe7Ft2ykJo",
         "Cu7nDu5Gn7E",
-        "z5VfdiXJSCE"
+        "z5VfdiXJSCE",
+        "Lj4oSIKhcUw"
       ],
       "complete": true
     },
@@ -35502,7 +35505,8 @@
         "pzyceuHNx0E",
         "G2kqjHZojF0",
         "4o33bTnPUZ4",
-        "Y6re-QzlpiU"
+        "Y6re-QzlpiU",
+        "ALJ6tOgkHfE"
       ],
       "complete": true
     },
@@ -110960,7 +110964,14 @@
         "6uQCnUvWygg",
         "pAsPJqCjEfQ",
         "kPuTaVNoo5Q",
-        "OuUc7-MaRTA"
+        "OuUc7-MaRTA",
+        "IfGdrazrY7E",
+        "mkleEsLJHLk",
+        "jNk5yXKV7QI",
+        "YS-bDWAk6kw",
+        "0I31VPI1qNk",
+        "P3P2Xeo3zk8",
+        "nkQfAN2wUls"
       ],
       "complete": true
     },
@@ -125937,7 +125948,8 @@
         "Q9a90UL_eCQ",
         "HTN1UW8gB3Y",
         "S2Y3ppmho74",
-        "4oNThCBfWq4"
+        "4oNThCBfWq4",
+        "oSK7wS_INGg"
       ],
       "complete": true
     },
@@ -126331,7 +126343,8 @@
         "FF_yfK-90Pk",
         "fMHwigsXzic",
         "RSayAnp_NGY",
-        "wKmX6ocrQAQ"
+        "wKmX6ocrQAQ",
+        "Y5dNwBcJgjM"
       ],
       "complete": true
     },
@@ -1228850,6 +1228863,110 @@
       "uploadDate": "20261217",
       "order": 1,
       "durationSec": 3581
+    },
+    "DSxKyXMzGEE": {
+      "id": "DSxKyXMzGEE",
+      "title": "Ahri SOLO KILLS LeBlanc | NA Master Patch 26.24 #shorts",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 13
+    },
+    "Im1VeANX5LY": {
+      "id": "Im1VeANX5LY",
+      "title": "Zed Mid vs Lissandra - KR Challenger Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 1881
+    },
+    "Lj4oSIKhcUw": {
+      "id": "Lj4oSIKhcUw",
+      "title": "Viper Jhin vs Ezreal [ ADC ] Korea Master 250 LP | Patch 26.24",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 1943
+    },
+    "ALJ6tOgkHfE": {
+      "id": "ALJ6tOgkHfE",
+      "title": "Ezreal vs Corki ADC - KR Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 2040
+    },
+    "IfGdrazrY7E": {
+      "id": "IfGdrazrY7E",
+      "title": "(T1 Aether) Poppy Support vs Camille (CFO 2274) - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 1660
+    },
+    "mkleEsLJHLk": {
+      "id": "mkleEsLJHLk",
+      "title": "Ekko Jungle vs Lillia - BR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 2,
+      "durationSec": 1515
+    },
+    "jNk5yXKV7QI": {
+      "id": "jNk5yXKV7QI",
+      "title": "Yasuo Top vs Jayce - EUW Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 3,
+      "durationSec": 1606
+    },
+    "YS-bDWAk6kw": {
+      "id": "YS-bDWAk6kw",
+      "title": "Viktor Bot vs Corki - EUW Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 4,
+      "durationSec": 1868
+    },
+    "0I31VPI1qNk": {
+      "id": "0I31VPI1qNk",
+      "title": "(KT Cracker) Cassiopeia Mid vs Syndra (NS Calix) - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 5,
+      "durationSec": 1739
+    },
+    "P3P2Xeo3zk8": {
+      "id": "P3P2Xeo3zk8",
+      "title": "(BFX Grizzly) Jayce Top vs Vladimir - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261217",
+      "order": 6,
+      "durationSec": 1739
+    },
+    "nkQfAN2wUls": {
+      "id": "nkQfAN2wUls",
+      "title": "Akali Mid vs Ryze - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261217",
+      "order": 7,
+      "durationSec": 1849
+    },
+    "oSK7wS_INGg": {
+      "id": "oSK7wS_INGg",
+      "title": "🛑 XiaoMing Swain Fill-In Support Gets MVP – Dominates the Entire Game with Crowd Control!",
+      "channel": "UCBnsdnhdPysrE0JCjQPn-QA",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 1401
+    },
+    "Y5dNwBcJgjM": {
+      "id": "Y5dNwBcJgjM",
+      "title": "DANTES TURNED ME INTO A HECARIM DEGENERATE",
+      "channel": "UCz0q7bCSob4akZUOWw3hoVA",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 3518
     }
   }
 }
