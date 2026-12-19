@@ -868,7 +868,8 @@
         "3IQqwYWCTMc",
         "DSxKyXMzGEE",
         "gzbQvkkp20Q",
-        "KUduzPtJ-cw"
+        "KUduzPtJ-cw",
+        "8R7kllkM_Ys"
       ],
       "complete": true
     },
@@ -4279,7 +4280,8 @@
         "Cx8w7xJ0r0k",
         "z5W9nGWe6zI",
         "ZyWCcPLVIVk",
-        "AqMc1jFfPWU"
+        "AqMc1jFfPWU",
+        "VKMCMSMxzkw"
       ],
       "complete": true
     },
@@ -16520,7 +16522,8 @@
         "z5VfdiXJSCE",
         "Lj4oSIKhcUw",
         "qYPuhzbGMSA",
-        "gUe3FKLTNtQ"
+        "gUe3FKLTNtQ",
+        "YdxL8TDrz3U"
       ],
       "complete": true
     },
@@ -111000,7 +111003,14 @@
         "Pw8xqGFaD-U",
         "TW3qXOss7ao",
         "0v6RPdFLoLs",
-        "opu9W368UtY"
+        "opu9W368UtY",
+        "WqUjG1xzIJE",
+        "I5mjbw-jN8c",
+        "4MdZ6WZFc3E",
+        "UZkGRwo3aZ4",
+        "8_JEULVnK1o",
+        "23HQsYJZRgA",
+        "8O-OH0lgj9E"
       ],
       "complete": true
     },
@@ -1229363,6 +1229373,86 @@
       "uploadDate": "20261218",
       "order": 2,
       "durationSec": 2538
+    },
+    "8R7kllkM_Ys": {
+      "id": "8R7kllkM_Ys",
+      "title": "Ahri SOLO KILLS Ekko | BR Master Patch 26.24 #shorts",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 17
+    },
+    "VKMCMSMxzkw": {
+      "id": "VKMCMSMxzkw",
+      "title": "Zed Mid vs Veigar - KR Master Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 1494
+    },
+    "YdxL8TDrz3U": {
+      "id": "YdxL8TDrz3U",
+      "title": "Deft Draven vs Kalista [ ADC ] Korea Grandmaster 1921 LP | Patch 26.24 ✅",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261218",
+      "order": 1,
+      "durationSec": 1134
+    },
+    "WqUjG1xzIJE": {
+      "id": "WqUjG1xzIJE",
+      "title": "Kog'Maw Mid vs Twisted Fate - NA Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 1669
+    },
+    "I5mjbw-jN8c": {
+      "id": "I5mjbw-jN8c",
+      "title": "Quinn Top vs Kennen - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 2,
+      "durationSec": 1713
+    },
+    "4MdZ6WZFc3E": {
+      "id": "4MdZ6WZFc3E",
+      "title": "Diana Jungle vs Nidalee - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 3,
+      "durationSec": 1725
+    },
+    "UZkGRwo3aZ4": {
+      "id": "UZkGRwo3aZ4",
+      "title": "Zaahen Jungle vs Lee Sin - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 4,
+      "durationSec": 1735
+    },
+    "8_JEULVnK1o": {
+      "id": "8_JEULVnK1o",
+      "title": "Talon Mid vs Twisted Fate - TW Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 5,
+      "durationSec": 1491
+    },
+    "23HQsYJZRgA": {
+      "id": "23HQsYJZRgA",
+      "title": "Amumu Support vs Alistar - EUW Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 6,
+      "durationSec": 1845
+    },
+    "8O-OH0lgj9E": {
+      "id": "8O-OH0lgj9E",
+      "title": "Aurelion Sol Bot vs Corki - EUW Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261218",
+      "order": 7,
+      "durationSec": 1567
     }
   }
 }
