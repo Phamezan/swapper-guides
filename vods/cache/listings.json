@@ -869,7 +869,8 @@
         "DSxKyXMzGEE",
         "gzbQvkkp20Q",
         "KUduzPtJ-cw",
-        "8R7kllkM_Ys"
+        "8R7kllkM_Ys",
+        "Diz1GsGReNc"
       ],
       "complete": true
     },
@@ -4281,7 +4282,9 @@
         "z5W9nGWe6zI",
         "ZyWCcPLVIVk",
         "AqMc1jFfPWU",
-        "VKMCMSMxzkw"
+        "VKMCMSMxzkw",
+        "DAC9xSOksWI",
+        "H0pJHAZsWH4"
       ],
       "complete": true
     },
@@ -16523,7 +16526,8 @@
         "Lj4oSIKhcUw",
         "qYPuhzbGMSA",
         "gUe3FKLTNtQ",
-        "YdxL8TDrz3U"
+        "YdxL8TDrz3U",
+        "vytpuR79lrI"
       ],
       "complete": true
     },
@@ -111010,7 +111014,14 @@
         "UZkGRwo3aZ4",
         "8_JEULVnK1o",
         "23HQsYJZRgA",
-        "8O-OH0lgj9E"
+        "8O-OH0lgj9E",
+        "b4XvllO2wbI",
+        "IfXtLHR-uAY",
+        "p7fdnVFNKsU",
+        "TOS-qHfwJfM",
+        "mltlldijlOM",
+        "1Pcp8mYeFO8",
+        "G9ZK52roffw"
       ],
       "complete": true
     },
@@ -121410,7 +121421,8 @@
         "L0JybMcKX6M",
         "lAaJZcsPSvY",
         "qDJiVJ80fek",
-        "x3hafLhJkwQ"
+        "x3hafLhJkwQ",
+        "PBOKnFSp1yw"
       ],
       "complete": true
     },
@@ -125992,7 +126004,8 @@
         "oSK7wS_INGg",
         "CNJ_0449yWA",
         "kwulBFbWjxc",
-        "TlMR_dKc5TE"
+        "TlMR_dKc5TE",
+        "rbzQpn5pBE8"
       ],
       "complete": true
     },
@@ -1229453,6 +1229466,110 @@
       "uploadDate": "20261218",
       "order": 7,
       "durationSec": 1567
+    },
+    "Diz1GsGReNc": {
+      "id": "Diz1GsGReNc",
+      "title": "(BRO SeTab) Ahri Mid vs Taliyah - KR Challenger Patch 26.24",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 1638
+    },
+    "DAC9xSOksWI": {
+      "id": "DAC9xSOksWI",
+      "title": "Zed Mid vs LeBlanc - NA Challenger Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 1889
+    },
+    "H0pJHAZsWH4": {
+      "id": "H0pJHAZsWH4",
+      "title": "Zed SOLO KILLS Rengar | BR Master Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261219",
+      "order": 2,
+      "durationSec": 13
+    },
+    "vytpuR79lrI": {
+      "id": "vytpuR79lrI",
+      "title": "DK Doran Aatrox vs Gangplank [ TOP ] Korea Master 695 LP | Patch 26.24",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 2184
+    },
+    "b4XvllO2wbI": {
+      "id": "b4XvllO2wbI",
+      "title": "Amumu Jungle vs Wukong - VN Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 1514
+    },
+    "IfXtLHR-uAY": {
+      "id": "IfXtLHR-uAY",
+      "title": "Vayne Top vs Olaf - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 2,
+      "durationSec": 1809
+    },
+    "p7fdnVFNKsU": {
+      "id": "p7fdnVFNKsU",
+      "title": "Quinn Jungle vs Jayce - VN Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 3,
+      "durationSec": 1857
+    },
+    "TOS-qHfwJfM": {
+      "id": "TOS-qHfwJfM",
+      "title": "Diana Mid vs Riven - EUW Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 4,
+      "durationSec": 1492
+    },
+    "mltlldijlOM": {
+      "id": "mltlldijlOM",
+      "title": "Pantheon Support vs Senna - NA Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 5,
+      "durationSec": 1773
+    },
+    "1Pcp8mYeFO8": {
+      "id": "1Pcp8mYeFO8",
+      "title": "Sion Top vs Aatrox - EUW Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 6,
+      "durationSec": 1513
+    },
+    "G9ZK52roffw": {
+      "id": "G9ZK52roffw",
+      "title": "Warwick Jungle vs Wukong - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 7,
+      "durationSec": 1831
+    },
+    "rbzQpn5pBE8": {
+      "id": "rbzQpn5pBE8",
+      "title": "🛑 XiaoMing Aatrox vs Kled - Ignite Kled Only Wants to Win Lane, What a Joke!",
+      "channel": "UCBnsdnhdPysrE0JCjQPn-QA",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 885
+    },
+    "PBOKnFSp1yw": {
+      "id": "PBOKnFSp1yw",
+      "title": "BeiFeng Qiyana vs Fizz — Diamond CN Server — Engsub",
+      "channel": "UC8_CJP1lfMjzGo_jkMW8SQg",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 921
     }
   }
 }
