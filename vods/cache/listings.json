@@ -870,7 +870,8 @@
         "gzbQvkkp20Q",
         "KUduzPtJ-cw",
         "8R7kllkM_Ys",
-        "Diz1GsGReNc"
+        "Diz1GsGReNc",
+        "sl1iVcHPzvY"
       ],
       "complete": true
     },
@@ -4285,7 +4286,9 @@
         "VKMCMSMxzkw",
         "DAC9xSOksWI",
         "H0pJHAZsWH4",
-        "ojy5e2HYU0M"
+        "ojy5e2HYU0M",
+        "wGh-LT0QYbw",
+        "gcm9gBMij-o"
       ],
       "complete": true
     },
@@ -5025,7 +5028,8 @@
         "DFfg9gSayGQ",
         "msdaJkIXvlo",
         "zhfuUW339ZI",
-        "1-POtpJVLf8"
+        "1-POtpJVLf8",
+        "NM-pf8bDf-0"
       ],
       "complete": true
     },
@@ -111029,7 +111033,12 @@
         "fbI0KHhI5GI",
         "pe99-vHDV7g",
         "Lo1O7LVodA8",
-        "6lvOTakSVrY"
+        "6lvOTakSVrY",
+        "PDrVymkiBDY",
+        "U0lUwDKb0JI",
+        "aV2AcC4vyW4",
+        "nLn-7YY1-Yo",
+        "hr2RuEw9ZD8"
       ],
       "complete": true
     },
@@ -135307,7 +135316,8 @@
         "KBm4LpA4Y0g",
         "fLjfEW6YOYk",
         "XYbP_vkwE68",
-        "IEs9fAFWLO8"
+        "IEs9fAFWLO8",
+        "swOZtBYJYo4"
       ],
       "complete": true
     },
@@ -135690,7 +135700,8 @@
         "2d1tHAkWKAg",
         "ifD9kfuzyp0",
         "X586QZOW0O4",
-        "8jr3gX7rB68"
+        "8jr3gX7rB68",
+        "wKYc2bhYdbA"
       ],
       "complete": true
     },
@@ -1229696,6 +1229707,94 @@
       "uploadDate": "20261219",
       "order": 4,
       "durationSec": 1389
+    },
+    "sl1iVcHPzvY": {
+      "id": "sl1iVcHPzvY",
+      "title": "Ahri Mid vs Annie - EUW Challenger Patch 26.24",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 1620
+    },
+    "wGh-LT0QYbw": {
+      "id": "wGh-LT0QYbw",
+      "title": "Zed SOLO KILLS Seraphine | BR Master Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 13
+    },
+    "gcm9gBMij-o": {
+      "id": "gcm9gBMij-o",
+      "title": "Zed Mid vs Vladimir - NA Challenger Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261219",
+      "order": 2,
+      "durationSec": 1544
+    },
+    "NM-pf8bDf-0": {
+      "id": "NM-pf8bDf-0",
+      "title": "MID.GG: [ LegitKorea ] Ahri MID vs Aurora | NA CHALLENGER | LOL Season 2026",
+      "channel": "UCE0Lc9IJigVbujM51FqkMwg",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 1714
+    },
+    "PDrVymkiBDY": {
+      "id": "PDrVymkiBDY",
+      "title": "Tahm Kench Top vs Ambessa - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 1732
+    },
+    "U0lUwDKb0JI": {
+      "id": "U0lUwDKb0JI",
+      "title": "Trundle Jungle vs Sion - EUW Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 2,
+      "durationSec": 1837
+    },
+    "aV2AcC4vyW4": {
+      "id": "aV2AcC4vyW4",
+      "title": "Zyra Support vs Renekton - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 3,
+      "durationSec": 1530
+    },
+    "nLn-7YY1-Yo": {
+      "id": "nLn-7YY1-Yo",
+      "title": "Anivia Top vs Pantheon - BR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 4,
+      "durationSec": 1801
+    },
+    "hr2RuEw9ZD8": {
+      "id": "hr2RuEw9ZD8",
+      "title": "Syndra Bot vs Caitlyn - NA Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261219",
+      "order": 5,
+      "durationSec": 1748
+    },
+    "swOZtBYJYo4": {
+      "id": "swOZtBYJYo4",
+      "title": "I Tried Selling a Nightmare—Then Saw My Signature",
+      "channel": "UCGZSita438Rw3GnkLTrsX7w",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 156
+    },
+    "wKYc2bhYdbA": {
+      "id": "wKYc2bhYdbA",
+      "title": "COPY THIS BUILD TO CLIMB OUT OF LOW ELO",
+      "channel": "UCnzE2sjqXiJLEHb6S1ioB-g",
+      "uploadDate": "20261219",
+      "order": 1,
+      "durationSec": 921
     }
   }
 }
