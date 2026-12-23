@@ -4319,7 +4319,9 @@
         "DjcxbXflDHE",
         "AxXO2sB0wkQ",
         "a7J3wr5tumg",
-        "kMNCsJyAYb8"
+        "kMNCsJyAYb8",
+        "XMfXhn94Odk",
+        "nrWFB19bQO4"
       ],
       "complete": true
     },
@@ -5067,7 +5069,8 @@
         "8-UDPwF1Tbc",
         "1v6vvP25BoA",
         "WFfqCuw0Lco",
-        "lhr52xN2DFk"
+        "lhr52xN2DFk",
+        "HTywLtSxvQc"
       ],
       "complete": true
     },
@@ -16583,7 +16586,8 @@
         "Sgjd68OlYMw",
         "Z2NwXH7Imec",
         "egYhXKWE6KU",
-        "RJhd6AQXoQQ"
+        "RJhd6AQXoQQ",
+        "uQLIcKKCOu0"
       ],
       "complete": true
     },
@@ -35600,7 +35604,11 @@
         "dpwgO_2VKd0",
         "_ewGW-Onnfs",
         "_0D79alTnbA",
-        "MsQElEeKvfU"
+        "MsQElEeKvfU",
+        "6RABPmlO-6Q",
+        "zwPxqp8_5i4",
+        "XVtIfGCSwJY",
+        "Bv1dOcTCTlU"
       ],
       "complete": true
     },
@@ -111186,7 +111194,15 @@
         "MiPpZHLamRE",
         "vHnqaLmHp-Y",
         "vN80m3ZcBqU",
-        "-B-qeCGiqiI"
+        "-B-qeCGiqiI",
+        "wSZes0u5X2E",
+        "rq3cz0CHQXo",
+        "63kjZ_8VX5Y",
+        "jjkRVuMnvdE",
+        "gOWhvVSKBUo",
+        "aCyS3s7TfC8",
+        "CMiGyYy1SSo",
+        "P3Zph5-rhP4"
       ],
       "complete": true
     },
@@ -134613,7 +134629,8 @@
         "96shkOc5KLo",
         "dMdcSGA8pJk",
         "zJgiol4IfZI",
-        "fWmXNvDSHJs"
+        "fWmXNvDSHJs",
+        "3Wd83Zq7H7I"
       ],
       "complete": true
     },
@@ -1231613,6 +1231630,142 @@
       "uploadDate": "20261223",
       "order": 6,
       "durationSec": 612
+    },
+    "XMfXhn94Odk": {
+      "id": "XMfXhn94Odk",
+      "title": "Zed SOLO KILLS Ivern | EUW Master Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261223",
+      "order": 1,
+      "durationSec": 13
+    },
+    "nrWFB19bQO4": {
+      "id": "nrWFB19bQO4",
+      "title": "Zed Jungle vs Lee Sin - TW Grandmaster Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261223",
+      "order": 2,
+      "durationSec": 1664
+    },
+    "HTywLtSxvQc": {
+      "id": "HTywLtSxvQc",
+      "title": "MID.GG: [ raikokatarina ] Ahri MID vs Zac | EUW GRANDMASTER | LOL Season 2026",
+      "channel": "UCE0Lc9IJigVbujM51FqkMwg",
+      "uploadDate": "20261223",
+      "order": 1,
+      "durationSec": 1492
+    },
+    "uQLIcKKCOu0": {
+      "id": "uQLIcKKCOu0",
+      "title": "Miss Fortune vs Corki [ ADC ] Korea Master 339 LP | Patch 26.24 ✅",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261223",
+      "order": 1,
+      "durationSec": 1663
+    },
+    "6RABPmlO-6Q": {
+      "id": "6RABPmlO-6Q",
+      "title": "Irelia vs Cho'Gatch Top - EUW Grandmaster - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261223",
+      "order": 1,
+      "durationSec": 1936
+    },
+    "zwPxqp8_5i4": {
+      "id": "zwPxqp8_5i4",
+      "title": "Nidalee vs Taliyah Jungle - KR Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261223",
+      "order": 2,
+      "durationSec": 1336
+    },
+    "XVtIfGCSwJY": {
+      "id": "XVtIfGCSwJY",
+      "title": "Varus vs Veigar ADC - KR Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261223",
+      "order": 3,
+      "durationSec": 1921
+    },
+    "Bv1dOcTCTlU": {
+      "id": "Bv1dOcTCTlU",
+      "title": "Zeri vs Corki ADC - KR Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261223",
+      "order": 4,
+      "durationSec": 1366
+    },
+    "wSZes0u5X2E": {
+      "id": "wSZes0u5X2E",
+      "title": "Azir Top vs Teemo - VN Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 1,
+      "durationSec": 1717
+    },
+    "rq3cz0CHQXo": {
+      "id": "rq3cz0CHQXo",
+      "title": "Twitch ADC vs Zeri - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 2,
+      "durationSec": 1801
+    },
+    "63kjZ_8VX5Y": {
+      "id": "63kjZ_8VX5Y",
+      "title": "Thresh Support vs Rell - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 3,
+      "durationSec": 1601
+    },
+    "jjkRVuMnvdE": {
+      "id": "jjkRVuMnvdE",
+      "title": "Aphelios ADC vs Vayne - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 4,
+      "durationSec": 1620
+    },
+    "gOWhvVSKBUo": {
+      "id": "gOWhvVSKBUo",
+      "title": "Jhin ADC vs Tristana - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 5,
+      "durationSec": 1738
+    },
+    "aCyS3s7TfC8": {
+      "id": "aCyS3s7TfC8",
+      "title": "Braum Support vs Alistar - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 6,
+      "durationSec": 1842
+    },
+    "CMiGyYy1SSo": {
+      "id": "CMiGyYy1SSo",
+      "title": "Senna ADC vs Corki - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 7,
+      "durationSec": 1826
+    },
+    "P3Zph5-rhP4": {
+      "id": "P3Zph5-rhP4",
+      "title": "Jarvan IV Jungle vs Nidalee - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 8,
+      "durationSec": 1807
+    },
+    "3Wd83Zq7H7I": {
+      "id": "3Wd83Zq7H7I",
+      "title": "Rank 1 Jinx : His Kiting Skill is LEGIT INSANE - Engsub ( vs Smolder, Xayah )",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261223",
+      "order": 1,
+      "durationSec": 1359
     }
   }
 }
