@@ -880,7 +880,9 @@
         "C15sqWWtmC0",
         "DWU9qDVRi60",
         "pKr3XuRisc8",
-        "xOUxxBkCttg"
+        "xOUxxBkCttg",
+        "WAoMAne3skI",
+        "1VG8NsKGIpk"
       ],
       "complete": true
     },
@@ -4315,7 +4317,9 @@
         "Ue8BE9JqvOc",
         "ydhou9PUhF4",
         "DjcxbXflDHE",
-        "AxXO2sB0wkQ"
+        "AxXO2sB0wkQ",
+        "a7J3wr5tumg",
+        "kMNCsJyAYb8"
       ],
       "complete": true
     },
@@ -16578,7 +16582,8 @@
         "4JLLYw_yBfM",
         "Sgjd68OlYMw",
         "Z2NwXH7Imec",
-        "egYhXKWE6KU"
+        "egYhXKWE6KU",
+        "RJhd6AQXoQQ"
       ],
       "complete": true
     },
@@ -35592,7 +35597,10 @@
         "D6if_a073ws",
         "hv3raEL9YoY",
         "lBU3vW2rmyg",
-        "dpwgO_2VKd0"
+        "dpwgO_2VKd0",
+        "_ewGW-Onnfs",
+        "_0D79alTnbA",
+        "MsQElEeKvfU"
       ],
       "complete": true
     },
@@ -111171,7 +111179,14 @@
         "AIY7liWxV2g",
         "WKMif-UTVWE",
         "xmNDn8fiROs",
-        "2GUgglzOCvw"
+        "2GUgglzOCvw",
+        "RDtP8El-RLA",
+        "-_bR6Twxf-U",
+        "6GEIXo6JJa8",
+        "MiPpZHLamRE",
+        "vHnqaLmHp-Y",
+        "vN80m3ZcBqU",
+        "-B-qeCGiqiI"
       ],
       "complete": true
     },
@@ -126166,7 +126181,8 @@
         "xzANQrSn9yY",
         "EmPPmfj7beE",
         "hIkMD0d2EJ0",
-        "CGF2vJFngMQ"
+        "CGF2vJFngMQ",
+        "dOj2qB9V2Rs"
       ],
       "complete": true
     },
@@ -134591,7 +134607,13 @@
         "wxhs6uOPHbY",
         "V9FiVqPq7rk",
         "GIU3CnFMjGw",
-        "5S0rZOTmRlg"
+        "5S0rZOTmRlg",
+        "1PRFMXhP6a8",
+        "JCTk8w_TIlo",
+        "96shkOc5KLo",
+        "dMdcSGA8pJk",
+        "zJgiol4IfZI",
+        "fWmXNvDSHJs"
       ],
       "complete": true
     },
@@ -1231415,6 +1231437,182 @@
       "uploadDate": "20261222",
       "order": 1,
       "durationSec": 1655
+    },
+    "WAoMAne3skI": {
+      "id": "WAoMAne3skI",
+      "title": "Ahri Mid vs Viktor - EUW Grandmaster Patch 26.24",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261223",
+      "order": 1,
+      "durationSec": 1510
+    },
+    "1VG8NsKGIpk": {
+      "id": "1VG8NsKGIpk",
+      "title": "Ahri SOLO KILLS Zed | BR Master Patch 26.24 #shorts",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261223",
+      "order": 2,
+      "durationSec": 13
+    },
+    "a7J3wr5tumg": {
+      "id": "a7J3wr5tumg",
+      "title": "Zed SOLO KILLS Lee Sin | KR Challenger Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261223",
+      "order": 1,
+      "durationSec": 13
+    },
+    "kMNCsJyAYb8": {
+      "id": "kMNCsJyAYb8",
+      "title": "Zed Mid vs Lissandra - NA Challenger Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261223",
+      "order": 2,
+      "durationSec": 1480
+    },
+    "RJhd6AQXoQQ": {
+      "id": "RJhd6AQXoQQ",
+      "title": "Fizz vs Kassadin [ MID ] Korea Challenger 1996 LP | Patch 26.24",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261223",
+      "order": 1,
+      "durationSec": 1666
+    },
+    "_ewGW-Onnfs": {
+      "id": "_ewGW-Onnfs",
+      "title": "ZED99 Zed vs Akali Mid - KR Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261223",
+      "order": 1,
+      "durationSec": 2376
+    },
+    "_0D79alTnbA": {
+      "id": "_0D79alTnbA",
+      "title": "Lee Sin vs Vi Jungle - KR Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261223",
+      "order": 2,
+      "durationSec": 1426
+    },
+    "MsQElEeKvfU": {
+      "id": "MsQElEeKvfU",
+      "title": "Akali vs Irelia Mid - KR Grandmaster - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261223",
+      "order": 3,
+      "durationSec": 2026
+    },
+    "RDtP8El-RLA": {
+      "id": "RDtP8El-RLA",
+      "title": "Rumble Mid vs Talon - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 1,
+      "durationSec": 1809
+    },
+    "-_bR6Twxf-U": {
+      "id": "-_bR6Twxf-U",
+      "title": "Olaf Jungle vs Lee Sin - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 2,
+      "durationSec": 1682
+    },
+    "6GEIXo6JJa8": {
+      "id": "6GEIXo6JJa8",
+      "title": "Smolder Mid vs Yone - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 3,
+      "durationSec": 1496
+    },
+    "MiPpZHLamRE": {
+      "id": "MiPpZHLamRE",
+      "title": "Varus Top vs Irelia - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 4,
+      "durationSec": 1584
+    },
+    "vHnqaLmHp-Y": {
+      "id": "vHnqaLmHp-Y",
+      "title": "Garen Mid vs Jayce - EUW Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 5,
+      "durationSec": 1427
+    },
+    "vN80m3ZcBqU": {
+      "id": "vN80m3ZcBqU",
+      "title": "Akshan Top vs Urgot - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 6,
+      "durationSec": 1567
+    },
+    "-B-qeCGiqiI": {
+      "id": "-B-qeCGiqiI",
+      "title": "(KT Hwichan) Corki Mid vs Diana - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261222",
+      "order": 7,
+      "durationSec": 1750
+    },
+    "dOj2qB9V2Rs": {
+      "id": "dOj2qB9V2Rs",
+      "title": "🛑 P2 XiaoMing First Strike vs K’Sante – Free Scaling and Getting Fed LOL!",
+      "channel": "UCBnsdnhdPysrE0JCjQPn-QA",
+      "uploadDate": "20261223",
+      "order": 1,
+      "durationSec": 1533
+    },
+    "1PRFMXhP6a8": {
+      "id": "1PRFMXhP6a8",
+      "title": "\"Jz\" This 5K HP TANKY VARUS Strategy is BREAKING Super Server HighElo - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261223",
+      "order": 1,
+      "durationSec": 1223
+    },
+    "JCTk8w_TIlo": {
+      "id": "JCTk8w_TIlo",
+      "title": "\"HanQL\" 2255lp Ezreal : His Mechanic is Just too Good, Feel Like SCRIPTING - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261223",
+      "order": 2,
+      "durationSec": 1432
+    },
+    "96shkOc5KLo": {
+      "id": "96shkOc5KLo",
+      "title": "DEFT : His Kalista is Crushing T1 Botlane in KR Challenger - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261223",
+      "order": 3,
+      "durationSec": 787
+    },
+    "dMdcSGA8pJk": {
+      "id": "dMdcSGA8pJk",
+      "title": "\"HanQL\" 2255lp Sivir : He Know Enemies Weakness is in Early Game so He Go ALL IN From Lv.1 - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261223",
+      "order": 4,
+      "durationSec": 640
+    },
+    "zJgiol4IfZI": {
+      "id": "zJgiol4IfZI",
+      "title": "Rank 1 Zeri : HOLY ... MOLY ... He Could Deal This BROKEN Damage with Only ONE ITEM ? Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261223",
+      "order": 5,
+      "durationSec": 1642
+    },
+    "fWmXNvDSHJs": {
+      "id": "fWmXNvDSHJs",
+      "title": "\"HanQL\" 2255lp Kai'sa : They Pick Annie ADC ? Oh Man This is Free Win For Me - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261223",
+      "order": 6,
+      "durationSec": 612
     }
   }
 }
