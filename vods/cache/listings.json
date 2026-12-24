@@ -883,7 +883,9 @@
         "xOUxxBkCttg",
         "WAoMAne3skI",
         "1VG8NsKGIpk",
-        "rOiQNqht66U"
+        "rOiQNqht66U",
+        "-4IqtvSyjmc",
+        "MN6HjCtPuyw"
       ],
       "complete": true
     },
@@ -4324,7 +4326,9 @@
         "XMfXhn94Odk",
         "nrWFB19bQO4",
         "8dj8crLtuBc",
-        "-jwSlvaqoeA"
+        "-jwSlvaqoeA",
+        "_0oopjQ0nEA",
+        "Th66FrOumL0"
       ],
       "complete": true
     },
@@ -35615,7 +35619,9 @@
         "XVtIfGCSwJY",
         "Bv1dOcTCTlU",
         "071uvyTniF0",
-        "u_KqgVEYRAA"
+        "u_KqgVEYRAA",
+        "VB-I_7R75I4",
+        "9IUD9p8hUxc"
       ],
       "complete": true
     },
@@ -111218,7 +111224,14 @@
         "cjZVFQ3aWZE",
         "XWDuSMRf_7Q",
         "iVFTJfNM5BE",
-        "CyuHuS7Zq1s"
+        "CyuHuS7Zq1s",
+        "kG-vkzom3BI",
+        "OQujzkeQhUY",
+        "I0slDZfdYh4",
+        "5AMUW6mMYfg",
+        "-d4ET13DuO8",
+        "QhSrAtnexLQ",
+        "L9WbLqIs-YY"
       ],
       "complete": true
     },
@@ -126215,7 +126228,8 @@
         "hIkMD0d2EJ0",
         "CGF2vJFngMQ",
         "dOj2qB9V2Rs",
-        "kWmUdhi4usQ"
+        "kWmUdhi4usQ",
+        "pfUiMgESNwA"
       ],
       "complete": true
     },
@@ -130558,7 +130572,8 @@
         "DaqGrB4t40Q",
         "u7E1Lz__TVI",
         "SvhtAvzyvRk",
-        "a7DCqOxKScY"
+        "a7DCqOxKScY",
+        "8fdU6L85H3c"
       ],
       "complete": true
     },
@@ -1231973,6 +1231988,126 @@
       "uploadDate": "20261223",
       "order": 4,
       "durationSec": 1441
+    },
+    "-4IqtvSyjmc": {
+      "id": "-4IqtvSyjmc",
+      "title": "Ahri Mid vs Azir - NA Challenger Patch 26.24",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261224",
+      "order": 1,
+      "durationSec": 1675
+    },
+    "MN6HjCtPuyw": {
+      "id": "MN6HjCtPuyw",
+      "title": "Ahri SOLO KILLS Mordekaiser | BR Master Patch 26.24 #shorts",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261224",
+      "order": 2,
+      "durationSec": 13
+    },
+    "_0oopjQ0nEA": {
+      "id": "_0oopjQ0nEA",
+      "title": "Zed SOLO KILLS Nasus | NA Challenger Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261224",
+      "order": 1,
+      "durationSec": 13
+    },
+    "Th66FrOumL0": {
+      "id": "Th66FrOumL0",
+      "title": "Zed Mid vs Nasus - NA Challenger Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261224",
+      "order": 2,
+      "durationSec": 1547
+    },
+    "VB-I_7R75I4": {
+      "id": "VB-I_7R75I4",
+      "title": "Jhin vs Kai'Sa ADC - KR Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261224",
+      "order": 1,
+      "durationSec": 1546
+    },
+    "9IUD9p8hUxc": {
+      "id": "9IUD9p8hUxc",
+      "title": "Akali vs Orianna Mid - KR Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261224",
+      "order": 2,
+      "durationSec": 1350
+    },
+    "kG-vkzom3BI": {
+      "id": "kG-vkzom3BI",
+      "title": "Ahri Mid vs Lissandra - NA Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261224",
+      "order": 1,
+      "durationSec": 1754
+    },
+    "OQujzkeQhUY": {
+      "id": "OQujzkeQhUY",
+      "title": "Nami Support vs Milio - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261224",
+      "order": 2,
+      "durationSec": 1678
+    },
+    "I0slDZfdYh4": {
+      "id": "I0slDZfdYh4",
+      "title": "Yunara ADC vs Lucian - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261224",
+      "order": 3,
+      "durationSec": 1678
+    },
+    "5AMUW6mMYfg": {
+      "id": "5AMUW6mMYfg",
+      "title": "(GAM Kiaya) Lee Sin Jungle vs Jayce - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261224",
+      "order": 4,
+      "durationSec": 1837
+    },
+    "-d4ET13DuO8": {
+      "id": "-d4ET13DuO8",
+      "title": "Kled Mid vs Akshan - BR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261224",
+      "order": 5,
+      "durationSec": 1813
+    },
+    "QhSrAtnexLQ": {
+      "id": "QhSrAtnexLQ",
+      "title": "Xayah ADC vs Corki - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261224",
+      "order": 6,
+      "durationSec": 1696
+    },
+    "L9WbLqIs-YY": {
+      "id": "L9WbLqIs-YY",
+      "title": "Kassadin Top vs Kled - EUW Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261223",
+      "order": 7,
+      "durationSec": 1800
+    },
+    "pfUiMgESNwA": {
+      "id": "pfUiMgESNwA",
+      "title": "🛑 XiaoMing Gangplank vs 600 LP Aatrox – Challenging a 600 LP Aatrox!",
+      "channel": "UCBnsdnhdPysrE0JCjQPn-QA",
+      "uploadDate": "20261224",
+      "order": 1,
+      "durationSec": 1503
+    },
+    "8fdU6L85H3c": {
+      "id": "8fdU6L85H3c",
+      "title": "I LAUGHED AT MY VIEWER'S MURAMANA GP BUILD... I WAS WRONG",
+      "channel": "UC8D5uv7_R_0rc1AAb4pFB4g",
+      "uploadDate": "20261224",
+      "order": 1,
+      "durationSec": 1801
     }
   }
 }
