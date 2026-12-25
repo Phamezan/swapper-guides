@@ -4337,7 +4337,9 @@
         "feDVbECxGqI",
         "yqo8py9Jqrs",
         "VL8XqbRaSBM",
-        "uL1qEObWJsY"
+        "uL1qEObWJsY",
+        "YXxM7wPKgto",
+        "DUyyAEzsjl4"
       ],
       "complete": true
     },
@@ -5089,7 +5091,8 @@
         "HTywLtSxvQc",
         "Ize4b_E3Wmw",
         "XKlJesGCxPk",
-        "NU7zCstAE6Q"
+        "NU7zCstAE6Q",
+        "fwf2C_tCgfs"
       ],
       "complete": true
     },
@@ -16610,7 +16613,8 @@
         "OO5EKWwbU08",
         "JhtOY-oCbSg",
         "A5bIRvsRI84",
-        "uFO5tYy5F3I"
+        "uFO5tYy5F3I",
+        "afrn1AAuDkU"
       ],
       "complete": true
     },
@@ -35642,7 +35646,9 @@
         "_k7qZAnfliw",
         "mwKFlyXCCos",
         "8wFMtwb5AAc",
-        "dwQ1EAIedm4"
+        "dwQ1EAIedm4",
+        "sGN59IK28vA",
+        "RrD9wDIjIOg"
       ],
       "complete": true
     },
@@ -111276,7 +111282,15 @@
         "GMd7GqX720Y",
         "E1cupWOZxgI",
         "H0SQB91pXm4",
-        "iAonn5-AkGs"
+        "iAonn5-AkGs",
+        "oDbREx-tOYo",
+        "4xerz0SR8Ig",
+        "qWV5j3neRqc",
+        "ErXZUM6P_O4",
+        "C6EntM0Kv7s",
+        "26YTsJEvzwQ",
+        "vF6x5f3Re4E",
+        "3OlxVeo1zNc"
       ],
       "complete": true
     },
@@ -1232621,6 +1232635,118 @@
       "uploadDate": "20261225",
       "order": 1,
       "durationSec": 1486
+    },
+    "YXxM7wPKgto": {
+      "id": "YXxM7wPKgto",
+      "title": "Zed SOLO KILLS Fiora | TW Master Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261225",
+      "order": 1,
+      "durationSec": 13
+    },
+    "DUyyAEzsjl4": {
+      "id": "DUyyAEzsjl4",
+      "title": "Zed Mid vs Irelia - NA Challenger Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261225",
+      "order": 2,
+      "durationSec": 1415
+    },
+    "fwf2C_tCgfs": {
+      "id": "fwf2C_tCgfs",
+      "title": "MID.GG: [ kireiOP ] Ahri MID vs Syndra | EUW MASTER | LOL Season 2026",
+      "channel": "UCE0Lc9IJigVbujM51FqkMwg",
+      "uploadDate": "20261225",
+      "order": 1,
+      "durationSec": 1693
+    },
+    "afrn1AAuDkU": {
+      "id": "afrn1AAuDkU",
+      "title": "Caitlyn vs Yunara [ ADC ] Korea Challenger 2275 LP | Patch 26.24",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261225",
+      "order": 1,
+      "durationSec": 2082
+    },
+    "sGN59IK28vA": {
+      "id": "sGN59IK28vA",
+      "title": "Gragas vs Fizz Mid - KR Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261225",
+      "order": 1,
+      "durationSec": 2296
+    },
+    "RrD9wDIjIOg": {
+      "id": "RrD9wDIjIOg",
+      "title": "Fizz vs Orianna Mid - KR Grandmaster - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261225",
+      "order": 2,
+      "durationSec": 1380
+    },
+    "oDbREx-tOYo": {
+      "id": "oDbREx-tOYo",
+      "title": "(KT Sero) Gnar Top vs K'Sante (GEN Siwoo) - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261225",
+      "order": 1,
+      "durationSec": 1527
+    },
+    "4xerz0SR8Ig": {
+      "id": "4xerz0SR8Ig",
+      "title": "Lillia Jungle vs Qiyana - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261225",
+      "order": 2,
+      "durationSec": 1831
+    },
+    "qWV5j3neRqc": {
+      "id": "qWV5j3neRqc",
+      "title": "Gangplank Top vs Jax - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261225",
+      "order": 3,
+      "durationSec": 1866
+    },
+    "ErXZUM6P_O4": {
+      "id": "ErXZUM6P_O4",
+      "title": "K'Sante Top vs Tryndamere - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261225",
+      "order": 4,
+      "durationSec": 1850
+    },
+    "C6EntM0Kv7s": {
+      "id": "C6EntM0Kv7s",
+      "title": "Soraka Support vs Thresh - VN Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261225",
+      "order": 5,
+      "durationSec": 1545
+    },
+    "26YTsJEvzwQ": {
+      "id": "26YTsJEvzwQ",
+      "title": "Zeri ADC vs Corki - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261225",
+      "order": 6,
+      "durationSec": 1589
+    },
+    "vF6x5f3Re4E": {
+      "id": "vF6x5f3Re4E",
+      "title": "Viego Mid vs Twisted Fate - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261225",
+      "order": 7,
+      "durationSec": 1515
+    },
+    "3OlxVeo1zNc": {
+      "id": "3OlxVeo1zNc",
+      "title": "Jinx ADC vs Yunara - EUW Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261225",
+      "order": 8,
+      "durationSec": 1685
     }
   }
 }
