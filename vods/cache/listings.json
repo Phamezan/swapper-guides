@@ -4346,7 +4346,8 @@
         "eOyF7UQfYrE",
         "UFE2-w3rrNk",
         "ea4cv61nJqE",
-        "2rsHmvsz0vo"
+        "2rsHmvsz0vo",
+        "H66cWYfUuPo"
       ],
       "complete": true
     },
@@ -5100,7 +5101,8 @@
         "XKlJesGCxPk",
         "NU7zCstAE6Q",
         "fwf2C_tCgfs",
-        "P6nBM-O2Acc"
+        "P6nBM-O2Acc",
+        "45V5k7Nu4Ts"
       ],
       "complete": true
     },
@@ -111318,7 +111320,14 @@
         "F9mqnFhNrYc",
         "uFefl18FjEY",
         "mswCp6iHn0M",
-        "RGtOQ1nVrsQ"
+        "RGtOQ1nVrsQ",
+        "VDhwCUlRHds",
+        "4m__GhnP344",
+        "60oXUuxuh6o",
+        "16ktCX5MkV4",
+        "hbmVH8HgRYw",
+        "ovmwB23gMR0",
+        "GjEMl0WtwRA"
       ],
       "complete": true
     },
@@ -1233134,6 +1233143,78 @@
       "uploadDate": "20261226",
       "order": 6,
       "durationSec": 1548
+    },
+    "H66cWYfUuPo": {
+      "id": "H66cWYfUuPo",
+      "title": "Zed Jungle vs Ekko - KR Challenger Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 1936
+    },
+    "45V5k7Nu4Ts": {
+      "id": "45V5k7Nu4Ts",
+      "title": "MID.GG: [ kireiOP ] Ahri MID vs Galio | EUW MASTER | LOL Season 2026",
+      "channel": "UCE0Lc9IJigVbujM51FqkMwg",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 1012
+    },
+    "VDhwCUlRHds": {
+      "id": "VDhwCUlRHds",
+      "title": "Olaf Top vs Renekton - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 1645
+    },
+    "4m__GhnP344": {
+      "id": "4m__GhnP344",
+      "title": "Sett Top vs Fiora - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 2,
+      "durationSec": 1869
+    },
+    "60oXUuxuh6o": {
+      "id": "60oXUuxuh6o",
+      "title": "Pyke Support vs Leona - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 3,
+      "durationSec": 1605
+    },
+    "16ktCX5MkV4": {
+      "id": "16ktCX5MkV4",
+      "title": "Ornn Top vs Zac - EUW Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 4,
+      "durationSec": 1596
+    },
+    "hbmVH8HgRYw": {
+      "id": "hbmVH8HgRYw",
+      "title": "Draven ADC vs Twitch - EUW Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 5,
+      "durationSec": 1816
+    },
+    "ovmwB23gMR0": {
+      "id": "ovmwB23gMR0",
+      "title": "LeBlanc Mid vs Twisted Fate - EUW Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 6,
+      "durationSec": 1667
+    },
+    "GjEMl0WtwRA": {
+      "id": "GjEMl0WtwRA",
+      "title": "Kha'Zix Jungle vs Nidalee - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 7,
+      "durationSec": 1621
     }
   }
 }
