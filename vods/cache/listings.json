@@ -889,7 +889,9 @@
         "3TW3ca2lGnQ",
         "NUDzaTbZwlg",
         "tjoeF0vEmqY",
-        "6lO3oRMCsQ4"
+        "6lO3oRMCsQ4",
+        "k9JxSvOdrs8",
+        "p2PLDx6llwY"
       ],
       "complete": true
     },
@@ -4342,7 +4344,9 @@
         "YXxM7wPKgto",
         "DUyyAEzsjl4",
         "eOyF7UQfYrE",
-        "UFE2-w3rrNk"
+        "UFE2-w3rrNk",
+        "ea4cv61nJqE",
+        "2rsHmvsz0vo"
       ],
       "complete": true
     },
@@ -16619,7 +16623,8 @@
         "A5bIRvsRI84",
         "uFO5tYy5F3I",
         "afrn1AAuDkU",
-        "ov764F13Jcs"
+        "ov764F13Jcs",
+        "ZC8qLYWyBs0"
       ],
       "complete": true
     },
@@ -111306,7 +111311,14 @@
         "iX8J4fy0vGE",
         "1Jbt4Kazo_Y",
         "qVBKuvAoXHA",
-        "OTbsa0buC9w"
+        "OTbsa0buC9w",
+        "tzQysloM3E0",
+        "mS5-srYdveM",
+        "tH5aVBVjz_k",
+        "F9mqnFhNrYc",
+        "uFefl18FjEY",
+        "mswCp6iHn0M",
+        "RGtOQ1nVrsQ"
       ],
       "complete": true
     },
@@ -126307,7 +126319,8 @@
         "pfUiMgESNwA",
         "Cpp0p0DzkaE",
         "it2opmIDNXA",
-        "iYcljrBBVyk"
+        "iYcljrBBVyk",
+        "g-LvaUmsCms"
       ],
       "complete": true
     },
@@ -134762,7 +134775,13 @@
         "KB6CK66h6Yw",
         "TekZbkVawVQ",
         "EML9v8HohbA",
-        "qPcnbQ8es0E"
+        "qPcnbQ8es0E",
+        "Mmcsb-v_Hlg",
+        "YZ4tlwVvGrE",
+        "3K343OAgehg",
+        "i1ZtQuG7hiw",
+        "AnBxoQcwDbI",
+        "EPFGpMLEO10"
       ],
       "complete": true
     },
@@ -1232963,6 +1232982,158 @@
       "uploadDate": "20261225",
       "order": 5,
       "durationSec": 951
+    },
+    "k9JxSvOdrs8": {
+      "id": "k9JxSvOdrs8",
+      "title": "Ahri Mid vs Katarina - KR Grandmaster Patch 26.24",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 1446
+    },
+    "p2PLDx6llwY": {
+      "id": "p2PLDx6llwY",
+      "title": "Ahri SOLO KILLS Zilean | EUW Master Patch 26.24 #shorts",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261226",
+      "order": 2,
+      "durationSec": 13
+    },
+    "ea4cv61nJqE": {
+      "id": "ea4cv61nJqE",
+      "title": "Zed SOLO KILLS Corki | EUW Grandmaster Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 13
+    },
+    "2rsHmvsz0vo": {
+      "id": "2rsHmvsz0vo",
+      "title": "Zed Mid vs Anivia - EUW Grandmaster Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261226",
+      "order": 2,
+      "durationSec": 1969
+    },
+    "ZC8qLYWyBs0": {
+      "id": "ZC8qLYWyBs0",
+      "title": "Fiora vs Ambessa [ Jungle ] Lol Korea Grandmaster 1688 LP | Patch 26.24 ✅",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 1749
+    },
+    "tzQysloM3E0": {
+      "id": "tzQysloM3E0",
+      "title": "Rammus Jungle vs Jarvan IV - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 1718
+    },
+    "mS5-srYdveM": {
+      "id": "mS5-srYdveM",
+      "title": "Yorick Top vs Riven - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 2,
+      "durationSec": 1684
+    },
+    "tH5aVBVjz_k": {
+      "id": "tH5aVBVjz_k",
+      "title": "Kalista ADC vs Lucian - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 3,
+      "durationSec": 1659
+    },
+    "F9mqnFhNrYc": {
+      "id": "F9mqnFhNrYc",
+      "title": "Samira ADC vs Aphelios - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 4,
+      "durationSec": 1739
+    },
+    "uFefl18FjEY": {
+      "id": "uFefl18FjEY",
+      "title": "Mordekaiser Top vs Gragas - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 5,
+      "durationSec": 1771
+    },
+    "mswCp6iHn0M": {
+      "id": "mswCp6iHn0M",
+      "title": "Illaoi Top vs Jayce - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 6,
+      "durationSec": 1663
+    },
+    "RGtOQ1nVrsQ": {
+      "id": "RGtOQ1nVrsQ",
+      "title": "Kayn Jungle vs Lee Sin - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261225",
+      "order": 7,
+      "durationSec": 1800
+    },
+    "g-LvaUmsCms": {
+      "id": "g-LvaUmsCms",
+      "title": "🛑 🛑 XiaoMing Phase Rush Destroys Yorick in Master Tier – So Satisfying! - XiaoMing Aatrox Guide",
+      "channel": "UCBnsdnhdPysrE0JCjQPn-QA",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 880
+    },
+    "Mmcsb-v_Hlg": {
+      "id": "Mmcsb-v_Hlg",
+      "title": "\"Jz\" 2000lp Kai'sa : FULL Attack Speed Kai'sa is UNSTOPABLLE MONSTER - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 986
+    },
+    "YZ4tlwVvGrE": {
+      "id": "YZ4tlwVvGrE",
+      "title": "\"Jz\" 2000LP Draven : His Mechanic is so BRUTAL, Relentless Machine, Never Backing Down - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261226",
+      "order": 2,
+      "durationSec": 917
+    },
+    "3K343OAgehg": {
+      "id": "3K343OAgehg",
+      "title": "Deft : His Zeri is Untouchable, God Level of Spacing in TeamFighting - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261226",
+      "order": 3,
+      "durationSec": 851
+    },
+    "i1ZtQuG7hiw": {
+      "id": "i1ZtQuG7hiw",
+      "title": "\"Jz\" 2000LP Varus : Sterak Varus ? This Dude is a Wild Animal - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261226",
+      "order": 4,
+      "durationSec": 1322
+    },
+    "AnBxoQcwDbI": {
+      "id": "AnBxoQcwDbI",
+      "title": "Rank 1 Jinx : He Just Need One Kill Reset Back to His GOD MODE - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261226",
+      "order": 5,
+      "durationSec": 1133
+    },
+    "EPFGpMLEO10": {
+      "id": "EPFGpMLEO10",
+      "title": "Rank 1 Zeri : This Man Always Going 1v9 in Challenger Elo \" 1800LP Match \" Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261226",
+      "order": 6,
+      "durationSec": 1548
     }
   }
 }
