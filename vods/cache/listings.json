@@ -891,7 +891,8 @@
         "tjoeF0vEmqY",
         "6lO3oRMCsQ4",
         "k9JxSvOdrs8",
-        "p2PLDx6llwY"
+        "p2PLDx6llwY",
+        "A6N-FJZT5lo"
       ],
       "complete": true
     },
@@ -4347,7 +4348,10 @@
         "UFE2-w3rrNk",
         "ea4cv61nJqE",
         "2rsHmvsz0vo",
-        "H66cWYfUuPo"
+        "H66cWYfUuPo",
+        "kaygmaGVq5s",
+        "Slt6Nn66j4g",
+        "1N91cP5TS58"
       ],
       "complete": true
     },
@@ -5102,7 +5106,8 @@
         "NU7zCstAE6Q",
         "fwf2C_tCgfs",
         "P6nBM-O2Acc",
-        "45V5k7Nu4Ts"
+        "45V5k7Nu4Ts",
+        "4sIfgZvFgVQ"
       ],
       "complete": true
     },
@@ -16626,7 +16631,8 @@
         "uFO5tYy5F3I",
         "afrn1AAuDkU",
         "ov764F13Jcs",
-        "ZC8qLYWyBs0"
+        "ZC8qLYWyBs0",
+        "0Zzg9jqpbhI"
       ],
       "complete": true
     },
@@ -111327,7 +111333,16 @@
         "16ktCX5MkV4",
         "hbmVH8HgRYw",
         "ovmwB23gMR0",
-        "GjEMl0WtwRA"
+        "GjEMl0WtwRA",
+        "Y7z2gTNnaro",
+        "mXsUiCHxA8E",
+        "NJC9jq68Y4w",
+        "q1pnHgDt4k8",
+        "PAXcG7OPEjI",
+        "ujrYUsdUC0o",
+        "8rHYpIjaXPw",
+        "8LtAhxcg50Q",
+        "Q4JyVzu5Z7U"
       ],
       "complete": true
     },
@@ -126329,7 +126344,8 @@
         "Cpp0p0DzkaE",
         "it2opmIDNXA",
         "iYcljrBBVyk",
-        "g-LvaUmsCms"
+        "g-LvaUmsCms",
+        "kkh44QwH9lg"
       ],
       "complete": true
     },
@@ -130271,7 +130287,8 @@
         "bz_wHsQG9Xk",
         "Kx_7ANg1xjs",
         "_fsiG1oNmOc",
-        "ZCb7Bjohdbk"
+        "ZCb7Bjohdbk",
+        "GYYL2eTRh9Q"
       ],
       "complete": true
     },
@@ -131816,7 +131833,11 @@
         "BaE1PmECwhg",
         "lD_7SxUzxsM",
         "1cUYCkXp5RM",
-        "FmsPiGLMcuo"
+        "FmsPiGLMcuo",
+        "DZSDHMmTDTw",
+        "RNy_WByBmxc",
+        "lVP7-paYLSw",
+        "AZdv6ClLXVg"
       ],
       "complete": true
     },
@@ -1233215,6 +1233236,174 @@
       "uploadDate": "20261226",
       "order": 7,
       "durationSec": 1621
+    },
+    "A6N-FJZT5lo": {
+      "id": "A6N-FJZT5lo",
+      "title": "Ahri Top vs Akali - EUW Grandmaster Patch 26.24",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 1211
+    },
+    "kaygmaGVq5s": {
+      "id": "kaygmaGVq5s",
+      "title": "Zed SOLO KILLS Cassiopeia | TW Challenger Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 12
+    },
+    "Slt6Nn66j4g": {
+      "id": "Slt6Nn66j4g",
+      "title": "Zed Mid vs Hwei - NA Grandmaster Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261226",
+      "order": 2,
+      "durationSec": 1623
+    },
+    "1N91cP5TS58": {
+      "id": "1N91cP5TS58",
+      "title": "Zed SOLO KILLS Teemo | KR Grandmaster Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261226",
+      "order": 3,
+      "durationSec": 13
+    },
+    "4sIfgZvFgVQ": {
+      "id": "4sIfgZvFgVQ",
+      "title": "MID.GG: [ kireiOP ] Ahri MID vs Katarina | EUW MASTER | LOL Season 2026",
+      "channel": "UCE0Lc9IJigVbujM51FqkMwg",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 1668
+    },
+    "0Zzg9jqpbhI": {
+      "id": "0Zzg9jqpbhI",
+      "title": "Viper Jhin vs Lucian [ ADC ] Korea Master 530 LP | Patch 26.24",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 1060
+    },
+    "Y7z2gTNnaro": {
+      "id": "Y7z2gTNnaro",
+      "title": "Shyvana Jungle vs Vi - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 1630
+    },
+    "mXsUiCHxA8E": {
+      "id": "mXsUiCHxA8E",
+      "title": "Malphite Top vs Irelia - NA Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 2,
+      "durationSec": 1803
+    },
+    "NJC9jq68Y4w": {
+      "id": "NJC9jq68Y4w",
+      "title": "Viktor Mid vs Twisted Fate - VN Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 3,
+      "durationSec": 1848
+    },
+    "q1pnHgDt4k8": {
+      "id": "q1pnHgDt4k8",
+      "title": "Tristana ADC vs Miss Fortune - BR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 4,
+      "durationSec": 1706
+    },
+    "PAXcG7OPEjI": {
+      "id": "PAXcG7OPEjI",
+      "title": "Shen Top vs Dr. Mundo - TW Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 5,
+      "durationSec": 1754
+    },
+    "ujrYUsdUC0o": {
+      "id": "ujrYUsdUC0o",
+      "title": "Urgot Top vs Sion - EUW Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 6,
+      "durationSec": 1545
+    },
+    "8rHYpIjaXPw": {
+      "id": "8rHYpIjaXPw",
+      "title": "Teemo Jungle vs Lee Sin - BR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 7,
+      "durationSec": 1779
+    },
+    "8LtAhxcg50Q": {
+      "id": "8LtAhxcg50Q",
+      "title": "Viego Jungle vs Diana - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 8,
+      "durationSec": 1755
+    },
+    "Q4JyVzu5Z7U": {
+      "id": "Q4JyVzu5Z7U",
+      "title": "Nilah ADC vs Varus - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 9,
+      "durationSec": 1535
+    },
+    "kkh44QwH9lg": {
+      "id": "kkh44QwH9lg",
+      "title": "🛑 XiaoMing First Strike vs Warwick in Master Tier – Teammates Won’t Stop Fighting LOL!",
+      "channel": "UCBnsdnhdPysrE0JCjQPn-QA",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 2169
+    },
+    "GYYL2eTRh9Q": {
+      "id": "GYYL2eTRh9Q",
+      "title": "IF YOU SUCK AT LEAGUE OF LEGENDS, JUST LOCK IN MASTER YI TOP! (THIS IS SO BROKEN)",
+      "channel": "UCaGzBvuWK_FtOSyt2CXAp7A",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 1742
+    },
+    "DZSDHMmTDTw": {
+      "id": "DZSDHMmTDTw",
+      "title": "AVERAGE AATROX PLAYER BTW",
+      "channel": "UCDKftvwXOkO_NpD6Ux7APUA",
+      "uploadDate": "20261226",
+      "order": 1,
+      "durationSec": 18
+    },
+    "RNy_WByBmxc": {
+      "id": "RNy_WByBmxc",
+      "title": "YEAH TANKS ARE TOTALLY BALANCED",
+      "channel": "UCDKftvwXOkO_NpD6Ux7APUA",
+      "uploadDate": "20261226",
+      "order": 2,
+      "durationSec": 178
+    },
+    "lVP7-paYLSw": {
+      "id": "lVP7-paYLSw",
+      "title": "IS ORNN A TANK OR AN ASSASSIN",
+      "channel": "UCDKftvwXOkO_NpD6Ux7APUA",
+      "uploadDate": "20261226",
+      "order": 3,
+      "durationSec": 152
+    },
+    "AZdv6ClLXVg": {
+      "id": "AZdv6ClLXVg",
+      "title": "RAGEBAITING ALL THE RANGED TOPS",
+      "channel": "UCDKftvwXOkO_NpD6Ux7APUA",
+      "uploadDate": "20261226",
+      "order": 4,
+      "durationSec": 1537
     }
   }
 }
