@@ -4355,7 +4355,8 @@
         "Slt6Nn66j4g",
         "1N91cP5TS58",
         "ueZzHX-_NsA",
-        "zd8y3MsTwjE"
+        "zd8y3MsTwjE",
+        "3meMIEzE43U"
       ],
       "complete": true
     },
@@ -5111,7 +5112,8 @@
         "fwf2C_tCgfs",
         "P6nBM-O2Acc",
         "45V5k7Nu4Ts",
-        "4sIfgZvFgVQ"
+        "4sIfgZvFgVQ",
+        "lhMLrVYuwfg"
       ],
       "complete": true
     },
@@ -16637,7 +16639,8 @@
         "ov764F13Jcs",
         "ZC8qLYWyBs0",
         "0Zzg9jqpbhI",
-        "zITwsnvguXI"
+        "zITwsnvguXI",
+        "oqtyFT_BcpU"
       ],
       "complete": true
     },
@@ -111355,7 +111358,15 @@
         "KwXUlIeQSe4",
         "q2e9rNr7P9Q",
         "iWMyn9d9yEI",
-        "So3hdPV7_DI"
+        "So3hdPV7_DI",
+        "Urg73tfTcBY",
+        "uA2J2I-Yg2U",
+        "kkqcLKLf6iA",
+        "3oyiXMmA-Oo",
+        "LoM-CO9cW3Q",
+        "f1yGgQ4Oreo",
+        "ShgYOhPLQUY",
+        "gLkMDmb5aZQ"
       ],
       "complete": true
     },
@@ -134828,7 +134839,8 @@
         "EPFGpMLEO10",
         "KYDKsYLIqr8",
         "UkNlq8MMatM",
-        "XCvtwGiwYnk"
+        "XCvtwGiwYnk",
+        "-W8Ya2VP8Jk"
       ],
       "complete": true
     },
@@ -135729,7 +135741,8 @@
         "IEs9fAFWLO8",
         "swOZtBYJYo4",
         "_OomaHnZuQo",
-        "N_fyNmkEtDo"
+        "N_fyNmkEtDo",
+        "f_HaHumHzvU"
       ],
       "complete": true
     },
@@ -1233557,6 +1233570,110 @@
       "uploadDate": "20261227",
       "order": 3,
       "durationSec": 909
+    },
+    "3meMIEzE43U": {
+      "id": "3meMIEzE43U",
+      "title": "Zed Mid vs Orianna - EUW Grandmaster Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261227",
+      "order": 1,
+      "durationSec": 2110
+    },
+    "lhMLrVYuwfg": {
+      "id": "lhMLrVYuwfg",
+      "title": "MID.GG: [ Broxah ] Ahri MID vs Syndra | EUW MASTER | LOL Season 2026",
+      "channel": "UCE0Lc9IJigVbujM51FqkMwg",
+      "uploadDate": "20261227",
+      "order": 1,
+      "durationSec": 1547
+    },
+    "oqtyFT_BcpU": {
+      "id": "oqtyFT_BcpU",
+      "title": "Lucian vs Caitlyn [ ADC ] Korea Challenger 2481 LP | Patch 26.24",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261227",
+      "order": 1,
+      "durationSec": 1196
+    },
+    "Urg73tfTcBY": {
+      "id": "Urg73tfTcBY",
+      "title": "Smolder ADC vs Varus - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261227",
+      "order": 1,
+      "durationSec": 1837
+    },
+    "uA2J2I-Yg2U": {
+      "id": "uA2J2I-Yg2U",
+      "title": "Rek'Sai Jungle vs Evelynn - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261227",
+      "order": 2,
+      "durationSec": 1576
+    },
+    "kkqcLKLf6iA": {
+      "id": "kkqcLKLf6iA",
+      "title": "Senna Support vs Pyke - EUW Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261227",
+      "order": 3,
+      "durationSec": 1777
+    },
+    "3oyiXMmA-Oo": {
+      "id": "3oyiXMmA-Oo",
+      "title": "Akshan Mid vs Vladimir - TW Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261227",
+      "order": 4,
+      "durationSec": 1654
+    },
+    "LoM-CO9cW3Q": {
+      "id": "LoM-CO9cW3Q",
+      "title": "Zilean Support vs Rell - TW Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261227",
+      "order": 5,
+      "durationSec": 1770
+    },
+    "f1yGgQ4Oreo": {
+      "id": "f1yGgQ4Oreo",
+      "title": "Aatrox Top vs Dr. Mundo - TW Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261227",
+      "order": 6,
+      "durationSec": 1596
+    },
+    "ShgYOhPLQUY": {
+      "id": "ShgYOhPLQUY",
+      "title": "(CFO 1Jiang) Jax Top vs Olaf - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261227",
+      "order": 7,
+      "durationSec": 1790
+    },
+    "gLkMDmb5aZQ": {
+      "id": "gLkMDmb5aZQ",
+      "title": "Wukong Jungle vs Kayn - VN Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261227",
+      "order": 8,
+      "durationSec": 1684
+    },
+    "-W8Ya2VP8Jk": {
+      "id": "-W8Ya2VP8Jk",
+      "title": "Rank 1 Kai'sa : Comback From Lossing in Laning Phase, Storming Master Elo with 20+ Kills - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261227",
+      "order": 1,
+      "durationSec": 1813
+    },
+    "f_HaHumHzvU": {
+      "id": "f_HaHumHzvU",
+      "title": "What If You Could Give Your Luck Away?",
+      "channel": "UCGZSita438Rw3GnkLTrsX7w",
+      "uploadDate": "20261227",
+      "order": 1,
+      "durationSec": 148
     }
   }
 }
