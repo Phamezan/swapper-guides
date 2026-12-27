@@ -892,7 +892,9 @@
         "6lO3oRMCsQ4",
         "k9JxSvOdrs8",
         "p2PLDx6llwY",
-        "A6N-FJZT5lo"
+        "A6N-FJZT5lo",
+        "0wtjTAaGN6Q",
+        "tPzi7AI7xFs"
       ],
       "complete": true
     },
@@ -4351,7 +4353,9 @@
         "H66cWYfUuPo",
         "kaygmaGVq5s",
         "Slt6Nn66j4g",
-        "1N91cP5TS58"
+        "1N91cP5TS58",
+        "ueZzHX-_NsA",
+        "zd8y3MsTwjE"
       ],
       "complete": true
     },
@@ -16632,7 +16636,8 @@
         "afrn1AAuDkU",
         "ov764F13Jcs",
         "ZC8qLYWyBs0",
-        "0Zzg9jqpbhI"
+        "0Zzg9jqpbhI",
+        "zITwsnvguXI"
       ],
       "complete": true
     },
@@ -35668,7 +35673,8 @@
         "sGN59IK28vA",
         "RrD9wDIjIOg",
         "dIlY_6oHVQg",
-        "i6WFgYVSIT0"
+        "i6WFgYVSIT0",
+        "h6-5qOm0fVM"
       ],
       "complete": true
     },
@@ -111342,7 +111348,14 @@
         "ujrYUsdUC0o",
         "8rHYpIjaXPw",
         "8LtAhxcg50Q",
-        "Q4JyVzu5Z7U"
+        "Q4JyVzu5Z7U",
+        "Txv09ChqGhk",
+        "pc5wPxIc6N0",
+        "9bX-IkPrRmQ",
+        "KwXUlIeQSe4",
+        "q2e9rNr7P9Q",
+        "iWMyn9d9yEI",
+        "So3hdPV7_DI"
       ],
       "complete": true
     },
@@ -126345,7 +126358,8 @@
         "it2opmIDNXA",
         "iYcljrBBVyk",
         "g-LvaUmsCms",
-        "kkh44QwH9lg"
+        "kkh44QwH9lg",
+        "8Egstv2LJSk"
       ],
       "complete": true
     },
@@ -134811,7 +134825,10 @@
         "3K343OAgehg",
         "i1ZtQuG7hiw",
         "AnBxoQcwDbI",
-        "EPFGpMLEO10"
+        "EPFGpMLEO10",
+        "KYDKsYLIqr8",
+        "UkNlq8MMatM",
+        "XCvtwGiwYnk"
       ],
       "complete": true
     },
@@ -1233404,6 +1233421,142 @@
       "uploadDate": "20261226",
       "order": 4,
       "durationSec": 1537
+    },
+    "0wtjTAaGN6Q": {
+      "id": "0wtjTAaGN6Q",
+      "title": "Ahri Mid vs Vex - EUW Challenger Patch 26.24",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261227",
+      "order": 1,
+      "durationSec": 1909
+    },
+    "tPzi7AI7xFs": {
+      "id": "tPzi7AI7xFs",
+      "title": "Ahri + Kai'Sa 2v2 DUO SUPPORT | VN Master Patch 26.24 #shorts",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261227",
+      "order": 2,
+      "durationSec": 16
+    },
+    "ueZzHX-_NsA": {
+      "id": "ueZzHX-_NsA",
+      "title": "Zed SOLO KILLS Fizz | BR Master Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261227",
+      "order": 1,
+      "durationSec": 13
+    },
+    "zd8y3MsTwjE": {
+      "id": "zd8y3MsTwjE",
+      "title": "Zed Mid vs Vladimir - EUW Challenger Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261227",
+      "order": 2,
+      "durationSec": 1661
+    },
+    "zITwsnvguXI": {
+      "id": "zITwsnvguXI",
+      "title": "Talon vs Jayce [ Jungle ] Korea Challenger 2512 LP | Patch 26.24 ✅",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261227",
+      "order": 1,
+      "durationSec": 1776
+    },
+    "h6-5qOm0fVM": {
+      "id": "h6-5qOm0fVM",
+      "title": "Ezreal vs Kai'Sa ADC - KR Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261227",
+      "order": 1,
+      "durationSec": 1630
+    },
+    "Txv09ChqGhk": {
+      "id": "Txv09ChqGhk",
+      "title": "Darius Top vs Pantheon (BLG Wenbo) - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261227",
+      "order": 1,
+      "durationSec": 1669
+    },
+    "pc5wPxIc6N0": {
+      "id": "pc5wPxIc6N0",
+      "title": "Ezreal ADC vs Jhin (BFX Ivory) - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261227",
+      "order": 2,
+      "durationSec": 1669
+    },
+    "9bX-IkPrRmQ": {
+      "id": "9bX-IkPrRmQ",
+      "title": "Garen Top vs Heimerdinger - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261227",
+      "order": 3,
+      "durationSec": 1853
+    },
+    "KwXUlIeQSe4": {
+      "id": "KwXUlIeQSe4",
+      "title": "Master Yi Jungle vs Sylas - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261227",
+      "order": 4,
+      "durationSec": 1586
+    },
+    "q2e9rNr7P9Q": {
+      "id": "q2e9rNr7P9Q",
+      "title": "Kassadin Mid vs Annie - EUW Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261227",
+      "order": 5,
+      "durationSec": 1574
+    },
+    "iWMyn9d9yEI": {
+      "id": "iWMyn9d9yEI",
+      "title": "Varus ADC vs Mel - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 6,
+      "durationSec": 1794
+    },
+    "So3hdPV7_DI": {
+      "id": "So3hdPV7_DI",
+      "title": "Rumble Top vs Gnar (TSW Dire) - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261226",
+      "order": 7,
+      "durationSec": 1450
+    },
+    "8Egstv2LJSk": {
+      "id": "8Egstv2LJSk",
+      "title": "🛑 XiaoMing Phase Rush vs Nasus in Master Tier – Enemy Disconnects at the Start!",
+      "channel": "UCBnsdnhdPysrE0JCjQPn-QA",
+      "uploadDate": "20261227",
+      "order": 1,
+      "durationSec": 1091
+    },
+    "KYDKsYLIqr8": {
+      "id": "KYDKsYLIqr8",
+      "title": "Teddy : My Team Only Has 2 Challenger ? I Gonna Facing 5 Challenger Enemies ? Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261227",
+      "order": 1,
+      "durationSec": 1268
+    },
+    "UkNlq8MMatM": {
+      "id": "UkNlq8MMatM",
+      "title": "1500LP Aphelios : You Should Let Me Base, Now You All In to My Trap - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261227",
+      "order": 2,
+      "durationSec": 1739
+    },
+    "XCvtwGiwYnk": {
+      "id": "XCvtwGiwYnk",
+      "title": "1500LP Zeri : He is The LAST MAN STANDING TO DEFENSED His Base - Engsub",
+      "channel": "UCvJaR5dqd4oKFCS7FHOgfRw",
+      "uploadDate": "20261227",
+      "order": 3,
+      "durationSec": 909
     }
   }
 }
