@@ -901,7 +901,9 @@
         "8DbzrYRhkiw",
         "UZY-GpMmWYI",
         "PzRSq6PN9T4",
-        "VdxmtEbWXHU"
+        "VdxmtEbWXHU",
+        "Gvoh-wWQEDA",
+        "Pfv8saJut0Y"
       ],
       "complete": true
     },
@@ -4378,7 +4380,9 @@
         "AOOTCMGrz8o",
         "nm81Jve_x0c",
         "hfqz8yl-Q5g",
-        "trE29gQZ_UE"
+        "trE29gQZ_UE",
+        "DZs3LTIZ1N8",
+        "2DxZXBB7OXA"
       ],
       "complete": true
     },
@@ -16675,7 +16679,8 @@
         "1Z5aQB9mUDg",
         "BxYVA9z7_64",
         "xL0sUOekfB4",
-        "OkM3aIz1HYg"
+        "OkM3aIz1HYg",
+        "JiD-0M5BsxA"
       ],
       "complete": true
     },
@@ -35723,7 +35728,8 @@
         "RAS1zoHu17o",
         "xKdh62Ev4WU",
         "59tkhbnFl1A",
-        "GTofLIUG8aM"
+        "GTofLIUG8aM",
+        "tU5H-doedl0"
       ],
       "complete": true
     },
@@ -111471,7 +111477,13 @@
         "y0tGs6qHR0k",
         "Y3ZPutf_LzI",
         "qjJanqXWiZc",
-        "A8yw1GWAsL8"
+        "A8yw1GWAsL8",
+        "5-TlJ3LgXHM",
+        "NzLav522lwk",
+        "MdIj8GMKXQc",
+        "axJRbnBxHQU",
+        "3gSviwpNepI",
+        "6LnBC2uIAHM"
       ],
       "complete": true
     },
@@ -126481,7 +126493,8 @@
         "zvYuTeEH7qI",
         "CIYXLaLfh7A",
         "GP5YD1-F63I",
-        "XyT3UQj795M"
+        "XyT3UQj795M",
+        "EDDya-5DfS0"
       ],
       "complete": true
     },
@@ -130426,7 +130439,8 @@
         "ZCb7Bjohdbk",
         "GYYL2eTRh9Q",
         "LXjdmDscrnk",
-        "dm9oHI9aMvA"
+        "dm9oHI9aMvA",
+        "hbqSEz_H_j8"
       ],
       "complete": true
     },
@@ -1235006,6 +1235020,118 @@
       "uploadDate": "20261229",
       "order": 1,
       "durationSec": 0
+    },
+    "Gvoh-wWQEDA": {
+      "id": "Gvoh-wWQEDA",
+      "title": "Ahri Mid vs Xerath - KR Challenger Patch 26.24",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261230",
+      "order": 1,
+      "durationSec": 1536
+    },
+    "Pfv8saJut0Y": {
+      "id": "Pfv8saJut0Y",
+      "title": "Ahri SOLO KILLS Taliyah | VN Master Patch 26.24 #shorts",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20261230",
+      "order": 2,
+      "durationSec": 13
+    },
+    "DZs3LTIZ1N8": {
+      "id": "DZs3LTIZ1N8",
+      "title": "Zed SOLO KILLS Xerath | NA Grandmaster Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261230",
+      "order": 1,
+      "durationSec": 13
+    },
+    "2DxZXBB7OXA": {
+      "id": "2DxZXBB7OXA",
+      "title": "Zed Mid vs Kassadin - EUW Grandmaster Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20261230",
+      "order": 2,
+      "durationSec": 1465
+    },
+    "JiD-0M5BsxA": {
+      "id": "JiD-0M5BsxA",
+      "title": "HLE Gumayusi Jhin vs Corki [ ADC ] Korea Master 130 LP | Patch 26.24",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20261230",
+      "order": 1,
+      "durationSec": 926
+    },
+    "tU5H-doedl0": {
+      "id": "tU5H-doedl0",
+      "title": "Camille vs Varus Top - EUW Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20261230",
+      "order": 1,
+      "durationSec": 1546
+    },
+    "5-TlJ3LgXHM": {
+      "id": "5-TlJ3LgXHM",
+      "title": "Warwick Top vs Malphite - TW Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261230",
+      "order": 1,
+      "durationSec": 1789
+    },
+    "NzLav522lwk": {
+      "id": "NzLav522lwk",
+      "title": "Karthus Jungle vs Viego - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261230",
+      "order": 2,
+      "durationSec": 1871
+    },
+    "MdIj8GMKXQc": {
+      "id": "MdIj8GMKXQc",
+      "title": "Brand Jungle vs Ekko - BR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261230",
+      "order": 3,
+      "durationSec": 1636
+    },
+    "axJRbnBxHQU": {
+      "id": "axJRbnBxHQU",
+      "title": "Jayce Mid vs Akshan - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261230",
+      "order": 4,
+      "durationSec": 1584
+    },
+    "3gSviwpNepI": {
+      "id": "3gSviwpNepI",
+      "title": "Poppy Jungle vs Talon - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261230",
+      "order": 5,
+      "durationSec": 1476
+    },
+    "6LnBC2uIAHM": {
+      "id": "6LnBC2uIAHM",
+      "title": "Xerath Bot vs Kai'Sa - KR Master Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20261230",
+      "order": 6,
+      "durationSec": 1843
+    },
+    "EDDya-5DfS0": {
+      "id": "EDDya-5DfS0",
+      "title": "🛑 XiaoMing Grasp vs 700 LP Shen – Completely DOMINATED!",
+      "channel": "UCBnsdnhdPysrE0JCjQPn-QA",
+      "uploadDate": "20261230",
+      "order": 1,
+      "durationSec": 906
+    },
+    "hbqSEz_H_j8": {
+      "id": "hbqSEz_H_j8",
+      "title": "I pulled off an ACTUAL 1v5 PENTAKILL to carry the game (OH MY GOD...)",
+      "channel": "UCaGzBvuWK_FtOSyt2CXAp7A",
+      "uploadDate": "20261230",
+      "order": 1,
+      "durationSec": 1492
     }
   }
 }
