@@ -907,7 +907,9 @@
         "9KyQdfkqeYI",
         "fbZ8K4zu3Rs",
         "csdHGo284nc",
-        "faIegswHRXA"
+        "faIegswHRXA",
+        "3izLz7Agqxg",
+        "jlq7b7z6ksM"
       ],
       "complete": true
     },
@@ -4396,7 +4398,9 @@
         "tARJedptMN0",
         "jWirL2WTadM",
         "_8RZNAoxTmI",
-        "HnaNGZIo6pY"
+        "HnaNGZIo6pY",
+        "bb4jQY_AyAs",
+        "_Nasoa6wLmQ"
       ],
       "complete": true
     },
@@ -16704,7 +16708,8 @@
         "rfk1a4J_gb0",
         "AZrNUHW8hwM",
         "qQUOCwBTZI8",
-        "7rqq01w4_sU"
+        "7rqq01w4_sU",
+        "GgQEKcv0SUc"
       ],
       "complete": true
     },
@@ -35763,7 +35768,10 @@
         "WoZcJe5I2fw",
         "O2oVyIE4Bdk",
         "Dzgfppn3xOI",
-        "m34d76Oyc2I"
+        "m34d76Oyc2I",
+        "JDFVMOnmw4g",
+        "C4b9lEqyMPw",
+        "9MZMf1QqWmI"
       ],
       "complete": true
     },
@@ -111559,7 +111567,13 @@
         "EfSSuEHX478",
         "gijIkRwsvA4",
         "MWiZhHzijNY",
-        "onE0Ne3bZCY"
+        "onE0Ne3bZCY",
+        "rup2qp6FLMs",
+        "as96VI-QRis",
+        "_-PPpFJ118I",
+        "teZnAAzLmE8",
+        "_C9xX4QCWyE",
+        "idx8ifci7nU"
       ],
       "complete": true
     },
@@ -126575,7 +126589,8 @@
         "EDDya-5DfS0",
         "iTnkzSyfJTU",
         "bm_S7AUVR14",
-        "ytqfwWjqLSc"
+        "ytqfwWjqLSc",
+        "oSq3kVO1wFs"
       ],
       "complete": true
     },
@@ -132083,7 +132098,8 @@
         "rfV6sWMObtY",
         "dHfoQpAfcPA",
         "QPtkoouWNOI",
-        "PAIEQjTCL9E"
+        "PAIEQjTCL9E",
+        "InBgULDpfVA"
       ],
       "complete": true
     },
@@ -1236023,6 +1236039,134 @@
       "uploadDate": "20261231",
       "order": 1,
       "durationSec": 1581
+    },
+    "3izLz7Agqxg": {
+      "id": "3izLz7Agqxg",
+      "title": "(BFX VicLa) Ahri Mid vs Jayce (EDG BuLLDoG) - KR Challenger Patch 26.24",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20270101",
+      "order": 1,
+      "durationSec": 1629
+    },
+    "jlq7b7z6ksM": {
+      "id": "jlq7b7z6ksM",
+      "title": "Ahri SOLO KILLS Sylas | EUW Grandmaster Patch 26.24 #shorts",
+      "channel": "UCBT1vkFS4C7GlsjyNfglgrw",
+      "uploadDate": "20270101",
+      "order": 2,
+      "durationSec": 13
+    },
+    "bb4jQY_AyAs": {
+      "id": "bb4jQY_AyAs",
+      "title": "Zed SOLO KILLS Elise | BR Master Patch 26.24 #shorts",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20270101",
+      "order": 1,
+      "durationSec": 13
+    },
+    "_Nasoa6wLmQ": {
+      "id": "_Nasoa6wLmQ",
+      "title": "Zed Mid vs Yone - NA Challenger Patch 26.24",
+      "channel": "UCEflCDloIcofvi2GFQOHvPg",
+      "uploadDate": "20270101",
+      "order": 2,
+      "durationSec": 1544
+    },
+    "GgQEKcv0SUc": {
+      "id": "GgQEKcv0SUc",
+      "title": "T1 Peyz Corki vs Jhin [ ADC ] Ranked Master Korea | Patch 26.24",
+      "channel": "UCmgtmJxFHtwLPru3JRlki5A",
+      "uploadDate": "20270101",
+      "order": 1,
+      "durationSec": 816
+    },
+    "JDFVMOnmw4g": {
+      "id": "JDFVMOnmw4g",
+      "title": "Graves vs Jarvan IV Jungle - KR Grandmaster - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20270101",
+      "order": 1,
+      "durationSec": 1756
+    },
+    "C4b9lEqyMPw": {
+      "id": "C4b9lEqyMPw",
+      "title": "Katarina vs Yone Mid - KR Grandmaster - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20270101",
+      "order": 2,
+      "durationSec": 1390
+    },
+    "9MZMf1QqWmI": {
+      "id": "9MZMf1QqWmI",
+      "title": "Ryze vs Qiyana Mid - KR Challenger - Patch 16.24 Season 16",
+      "channel": "UCejjkETjJXop6MP8eMjYL3g",
+      "uploadDate": "20270101",
+      "order": 3,
+      "durationSec": 1666
+    },
+    "rup2qp6FLMs": {
+      "id": "rup2qp6FLMs",
+      "title": "Caitlyn ADC vs Jinx - EUW Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20270101",
+      "order": 1,
+      "durationSec": 1742
+    },
+    "as96VI-QRis": {
+      "id": "as96VI-QRis",
+      "title": "Taric Support vs Zyra - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20270101",
+      "order": 2,
+      "durationSec": 1848
+    },
+    "_-PPpFJ118I": {
+      "id": "_-PPpFJ118I",
+      "title": "Urgot Top vs Fiora - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20270101",
+      "order": 3,
+      "durationSec": 1830
+    },
+    "teZnAAzLmE8": {
+      "id": "teZnAAzLmE8",
+      "title": "Milio Support vs Camille - KR Challenger Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20270101",
+      "order": 4,
+      "durationSec": 1413
+    },
+    "_C9xX4QCWyE": {
+      "id": "_C9xX4QCWyE",
+      "title": "Samira ADC vs Sivir - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20270101",
+      "order": 5,
+      "durationSec": 1802
+    },
+    "idx8ifci7nU": {
+      "id": "idx8ifci7nU",
+      "title": "Lillia Jungle vs Elise - KR Grandmaster Patch 26.24",
+      "channel": "UCsVz2qkd_oGXGC66fcH4SFA",
+      "uploadDate": "20270101",
+      "order": 6,
+      "durationSec": 1638
+    },
+    "oSq3kVO1wFs": {
+      "id": "oSq3kVO1wFs",
+      "title": "🛑 XiaoMing 600 LP Aatrox vs Fiora – Completely Outclassing Her! LOL!",
+      "channel": "UCBnsdnhdPysrE0JCjQPn-QA",
+      "uploadDate": "20270101",
+      "order": 1,
+      "durationSec": 1072
+    },
+    "InBgULDpfVA": {
+      "id": "InBgULDpfVA",
+      "title": "\"FIGHTING\" AGAINST WARWICK...",
+      "channel": "UCDKftvwXOkO_NpD6Ux7APUA",
+      "uploadDate": "20261231",
+      "order": 1,
+      "durationSec": 1196
     }
   }
 }
